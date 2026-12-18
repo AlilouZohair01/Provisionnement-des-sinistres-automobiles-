@@ -1,0 +1,439 @@
+model,candidate,cutoff,split,GRCODE,GRNAME,eligible_cells,actual_payments,predicted_payments,signed_error,absolute_insurer_error
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10007,Nevada General Ins Co,45,4813.0,4990.561710184494,177.56171018449368,177.56171018449368
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10019,Overseas Partners Us Reins Co,45,3519.0,2488.1595150822077,-1030.8404849177923,1030.8404849177923
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10022,Agway Ins Co,45,5444.0,6124.859180247591,680.8591802475912,680.8591802475912
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10049,All Nation Ins Co,45,3153.0,4189.899109498381,1036.8991094983812,1036.8991094983812
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10204,Consumers Ins Usa Inc,45,375.0,638.1662565986595,263.1662565986595,263.1662565986595
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10308,Antilles Ins Co,45,201.0,52.01840972070722,-148.9815902792928,148.9815902792928
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10336,Usauto Ins Co,45,620.0,712.7742536055104,92.77425360551035,92.77425360551035
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,1066,Island Ins Cos Grp,45,21332.0,24846.756558653942,3514.756558653942,3514.756558653942
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10783,Cornerstone Natl Ins Co,45,678.0,654.8974879046002,-23.10251209539979,23.10251209539979
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,10790,American Vehicle Ins Co,45,3126.0,4411.360157254283,1285.360157254283,1285.360157254283
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,1090,Kentucky Farm Bureau Mut Ins Grp,45,114457.0,126394.5688911913,11937.568891191302,11937.568891191302
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,11037,Eveready Ins Co,45,3840.0,3959.4592500218846,119.4592500218846,119.4592500218846
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,11126,Yasuda Fire & Marine Ins Co Of Amer,45,945.0,881.1100873862476,-63.88991261375236,63.88991261375236
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,11150,First Amer Ins Co,45,1147.0,1719.5507572849046,572.5507572849046,572.5507572849046
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,11231,Generali Us Branch,45,17202.0,27474.622980391156,10272.622980391156,10272.622980391156
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,11460,Homestead Ins Co,45,1.0,34.1495926226426,33.1495926226426,33.1495926226426
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,11819,Manhattan Re Ins Co,45,9.0,0.018881063186073747,-8.981118936813926,8.981118936813926
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,12360,Ocean Harbor Cas Ins Co,45,9148.0,-6499.276872854705,-15647.276872854705,15647.276872854705
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,1252,Penn Miller Grp,45,103.0,64.4467860731855,-38.55321392681449,38.55321392681449
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,1279,American Modern Ins Grp Inc,45,556.0,868.9609403491147,312.9609403491147,312.9609403491147
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13285,Allegheny Cas Co,45,0.0,3.585685884692095,3.585685884692095,3.585685884692095
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13420,Badger Mut Ins Co,45,10355.0,16550.525112716226,6195.525112716226,6195.525112716226
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13439,Partners Mut Ins Co,45,5794.0,6445.917481017471,651.9174810174709,651.9174810174709
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13501,Brethren Mut Ins Co,45,11394.0,12520.141986715267,1126.1419867152672,1126.1419867152672
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13528,Brotherhood Mut Ins Co,45,132.0,1211.9777951538829,1079.9777951538829,1079.9777951538829
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13587,Chicago Mut Ins Co,45,1474.0,1902.727060215943,428.7270602159431,428.7270602159431
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13595,Spartan Ins Co,45,1380.0,2070.1397583913013,690.1397583913013,690.1397583913013
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13641,Colorado Farm Bureau Mut Ins Co,45,8173.0,11721.057532765286,3548.057532765286,3548.057532765286
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13781,US Lloyds Ins Co,45,371.0,1362.3551134575769,991.3551134575769,991.3551134575769
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13889,Farmers Mut Ins Co Of NE,45,16145.0,16544.24415047592,399.244150475919,399.244150475919
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,13943,Fitchburg Mut Ins Co,45,8975.0,14935.903116440739,5960.903116440739,5960.903116440739
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14044,Goodville Mut Cas Co,45,3321.0,3316.1683189038413,-4.831681096158718,4.831681096158718
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14176,Hastings Mut Ins Co,45,22632.0,27169.115804764202,4537.115804764202,4537.115804764202
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14257,IMT Ins Co Mut,45,11906.0,12167.720993853482,261.72099385348156,261.72099385348156
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14281,Inland Mut Ins Co,45,0.0,0.0,0.0,0.0
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14311,Interboro Mut Ind Ins Co,45,31089.0,39397.99038863249,8308.99038863249,8308.99038863249
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14370,Lebanon Mut Ins Co,45,334.0,685.2736095895557,351.2736095895557,351.2736095895557
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14443,Madison Mut Ins Co,45,8904.0,11926.691001769354,3022.6910017693535,3022.6910017693535
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14550,Wea Prop & Cas Ins Co,45,1439.0,2866.36105985796,1427.3610598579598,1427.3610598579598
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,14885,Northwest Gf Mut Ins Co,45,-2.0,0.19859401054586903,2.198594010545869,2.198594010545869
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15024,Preferred Mut Ins Co,45,24835.0,28638.656257861174,3803.656257861174,3803.656257861174
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15172,Southern Mut Ins Co,45,184.0,176.40894069080218,-7.591059309197817,7.591059309197817
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15199,Standard Mut Ins Co,45,14386.0,19580.099263259228,5194.099263259228,5194.099263259228
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15210,Sterling Ins Co,45,981.0,1072.537422440164,91.53742244016394,91.53742244016394
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,1538,Farmers Automobile Grp,45,37397.0,42833.45237338979,5436.452373389788,5436.452373389788
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15393,Wisconsin American Mut Ins Co,45,2607.0,4198.996854016756,1591.9968540167556,1591.9968540167556
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15407,Wolverine Mut Ins Co,45,3466.0,4141.096869336004,675.0968693360037,675.0968693360037
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15660,Motor Club Ins Assoc,45,5897.0,5707.823431784725,-189.17656821527544,189.17656821527544
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,15997,Maine Mut Fire Ins Co,45,10218.0,9375.737197565977,-842.2628024340229,842.2628024340229
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,16373,Battle Creek Mut Ins Co,45,707.0,631.7799654763512,-75.22003452364879,75.22003452364879
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,16799,Wayne Mut Ins Co,45,2386.0,4197.240182650021,1811.2401826500209,1811.2401826500209
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,1716,Germania Ins Grp,45,9458.0,8317.652459088182,-1140.3475409118182,1140.3475409118182
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,17299,Mennonite Mut Ins Co,45,357.0,887.6938228909721,530.6938228909721,530.6938228909721
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,1767,State Farm Mut Grp,45,11561327.0,12586821.363382606,1025494.3633826058,1025494.3633826058
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,17884,German Mut Ins Co,45,1578.0,2096.6843639695717,518.6843639695717,518.6843639695717
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,18163,Cooperativa D Seguros Multiples PR,45,11364.0,14259.438377030252,2895.438377030252,2895.438377030252
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,18309,Pioneer State Mut Ins Co,45,1839.0,17128.389392145167,15289.389392145167,15289.389392145167
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,18380,Pacific Ind Ins Co,45,353.0,612.1285827870782,259.12858278707824,259.12858278707824
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,18538,Bancinsure Inc,45,0.0,0.0,0.0,0.0
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,18686,Co-Operative Ins Co,45,652.0,1025.9851319133722,373.98513191337224,373.98513191337224
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,18791,Virginia Mut Ins Co,45,12041.0,11440.010178212962,-600.9898217870377,600.9898217870377
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,19020,Bell United Ins Co,45,1590.0,2589.754243365321,999.7542433653211,999.7542433653211
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,19119,National Unity Ins Co,45,1009.0,1253.6849572770652,244.68495727706522,244.68495727706522
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,19780,Springfield Fire & Cas Co,45,1104.0,1444.385913126066,340.38591312606604,340.38591312606604
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,2003,United Services Automobile Asn Grp,45,1745835.0,1964890.1330834515,219055.13308345154,219055.13308345154
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,20430,Harbor Ins Co,45,467.0,907.1880339940076,440.1880339940076,440.1880339940076
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,20800,Southland Lloyds Ins Co,45,0.0,0.0,0.0,0.0
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,21172,Vanliner Ins Co,45,277.0,618.2734320699675,341.2734320699675,341.2734320699675
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,2143,Farmers Alliance Mut & Affiliates,45,13411.0,13709.86258801931,298.86258801931035,298.86258801931035
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,2208,Oklahoma Farm Grp,45,22151.0,23129.263769117948,978.263769117948,978.263769117948
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,22390,Wellington Ins Co,45,1157.0,3280.641380808306,2123.641380808306,2123.641380808306
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,2259,Occidental Fire & Cas Co Grp,45,4049.0,4385.856392515764,336.8563925157641,336.8563925157641
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,23574,Midwest Family Mut Ins Co,45,2566.0,3147.0103580958157,581.0103580958157,581.0103580958157
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,23663,National American Ins Co,45,3777.0,3553.6709471102095,-223.32905288979055,223.32905288979055
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,23876,Mapfre Reins Corp,45,1841.0,2510.7584862652193,669.7584862652193,669.7584862652193
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,25275,State-Wide Ins Co,45,25183.0,20458.994517222556,-4724.005482777444,4724.005482777444
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,25755,Peachtree Cas Ins Co,45,2171.0,2131.059655878951,-39.94034412104884,39.94034412104884
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,26077,Lancer Ins Co,45,2842.0,1219.4492605661292,-1622.5507394338708,1622.5507394338708
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,266,Public Underwriters Grp,45,31633.0,28995.93671160281,-2637.0632883971884,2637.0632883971884
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,26808,Gulf States Ins Co,45,415.0,333.6379804892273,-81.36201951077271,81.36201951077271
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,26905,Century-Natl Ins Co,45,1670.0,4801.670738135558,3131.670738135558,3131.670738135558
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,27022,Wisconsin Mut Ins Co,45,9748.0,12618.454207946575,2870.4542079465755,2870.4542079465755
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,27065,Rockford Mut Ins Co,45,5866.0,6205.920732496624,339.9207324966237,339.9207324966237
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,27499,Southwest General Ins Co,45,390.0,230.69760933068335,-159.30239066931665,159.30239066931665
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,27766,Missouri Valley Mut Ins Co,45,152.0,272.38822414767924,120.38822414767924,120.38822414767924
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,27980,Federated Natl Ins Co,45,4075.0,6587.40533268863,2512.4053326886296,2512.4053326886296
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,29297,Home State Cnty Mut Ins Co,45,1145.0,1800.0573532883961,655.0573532883961,655.0573532883961
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,29378,Old American Cty Mut Fire Ins Co,45,936.0,1458.4055287886097,522.4055287886097,522.4055287886097
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,29440,Mountain West Farm Bu Mut Ins Co,45,16397.0,14368.741496765904,-2028.2585032340958,2028.2585032340958
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,31062,IFA Ins Co,45,21543.0,22413.1372019926,870.1372019925984,870.1372019925984
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,3131,Aegis Grp,45,29.0,4.738461538461561,-24.26153846153844,24.26153846153844
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,31550,Haulers Ins Co Inc,45,2307.0,2900.8168903892706,593.8168903892706,593.8168903892706
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,31810,Middle States Ins Co Inc,45,-53.0,679.9444752860664,732.9444752860664,732.9444752860664
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,32301,Nichido Fire & Marine Ins Co Ltd,45,106.0,321.2116250198754,215.21162501987538,215.21162501987538
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,32387,Star Cas Ins Co,45,1958.0,2364.484181454513,406.48418145451296,406.48418145451296
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,3240,NC Farm Bureau Ins Grp,45,135891.0,178201.4874217381,42310.4874217381,42310.4874217381
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,32743,Alliance Mut Ins Co,45,704.0,596.6755459848367,-107.32445401516327,107.32445401516327
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,33499,Dorinco Rein Co,45,45774.0,57429.00874560026,11655.008745600258,11655.008745600258
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,33545,Seminole Cas Ins Co,45,3250.0,3090.595431460664,-159.4045685393362,159.4045685393362
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,34509,Rider Ins Co,45,2797.0,3313.583104606,516.5831046059998,516.5831046059998
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,34525,First American Specilaty Ins Co,45,479.0,441.8248935952605,-37.175106404739495,37.175106404739495
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,34592,Nodak Mut Ins Co,45,11366.0,14545.726750975235,3179.7267509752346,3179.7267509752346
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,34606,Center Mut Ins Co,45,2706.0,2000.0853507884804,-705.9146492115196,705.9146492115196
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,3492,Florists Mut Ins Grp,45,10.0,5.80966541424271,-4.19033458575729,4.19033458575729
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,35173,Agency Ins Co Of MD Inc,45,4355.0,4714.6192250560725,359.61922505607254,359.61922505607254
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,353,Celina Mut Grp,45,10244.0,14556.108623456195,4312.108623456195,4312.108623456195
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,35408,Sirius Amer Ins Co,45,3198.0,2348.008939829368,-849.991060170632,849.991060170632
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,37028,New Jersey Citizens United Rcp Exch,45,12955.0,18346.7343100716,5391.734310071599,5391.734310071599
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,37486,National Automotive Ins,45,633.0,843.8450994713068,210.84509947130675,210.84509947130675
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,37850,Pacific Specialty Ins Co,45,4518.0,2678.2811619604727,-1839.7188380395273,1839.7188380395273
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,388,Federal Ins Co Grp,45,137642.0,367607.30898960144,229965.30898960144,229965.30898960144
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,38997,Nissan Fire & Marine Ins Co Us Br,45,0.0,-0.024432809773123676,-0.024432809773123676,0.024432809773123676
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,39381,Adriatic Ins Co,45,0.0,0.0,0.0,0.0
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,40223,Baltica-Skandinavia Rein Co Of Amer,45,0.0,0.0,0.0,0.0
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,40550,Pacific Pioneer Ins Co,45,6405.0,11782.726452458934,5377.726452458934,5377.726452458934
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,40568,Seguros Triples Inc,45,987.0,716.4093183832855,-270.5906816167145,270.5906816167145
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,40720,Interstate Auto Ins Co Inc,45,199.0,527.0894722197266,328.08947221972664,328.08947221972664
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,41041,Auto Club South Ins Co,45,2416.0,3687.0848346578855,1271.0848346578855,1271.0848346578855
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,41459,Armed Forces Ins Exchange,45,395.0,141.54904671696718,-253.45095328303282,253.45095328303282
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,41700,Southern Group Ind Inc,45,4802.0,10659.048938592796,5857.048938592796,5857.048938592796
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,42439,Toa-Re Ins Co Of Amer,45,14684.0,8645.43229512838,-6038.567704871621,6038.567704871621
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,42552,Nova Cas Co,45,107.0,383.9228828754484,276.9228828754484,276.9228828754484
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,42749,Traders Ins Co,45,1851.0,719.1678905883981,-1131.8321094116018,1131.8321094116018
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,42846,Atlantic Cas Ins Co,45,4415.0,5496.5920271438445,1081.5920271438445,1081.5920271438445
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,43,IDS Property Cas Ins Co,45,50141.0,55275.37237793107,5134.372377931068,5134.372377931068
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,43354,San Antonio Reins Co,45,43.0,55.856612565882116,12.856612565882116,12.856612565882116
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,43494,American Hallmark Ins Co Of TX,45,4323.0,5857.125940808789,1534.125940808789,1534.125940808789
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,460,Buckeye Ins Grp,45,2546.0,1909.4529543168585,-636.5470456831415,636.5470456831415
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,4839,FL Farm Bureau Grp,45,294557.0,296280.51078504487,1723.5107850448694,1723.5107850448694
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,5185,Grinnell Mut Grp,45,38267.0,46136.90319583636,7869.903195836363,7869.903195836363
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,5320,Cameron Mut Grp,45,7963.0,8600.720569046442,637.7205690464416,637.7205690464416
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,5690,Farmers Mtl Hail Ins Co Of Ia Grp,45,2448.0,3048.334904005442,600.3349040054418,600.3349040054418
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,620,Employers Mut Co Of Des Moines,45,68330.0,70571.2242272468,2241.2242272467993,2241.2242272467993
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,671,Farm Bureau Of MI Grp,45,49957.0,68765.81732294953,18808.81732294953,18808.81732294953
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,6807,Amerisafe Grp,45,572.0,646.4888155423488,74.48881554234879,74.48881554234879
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,692,Wawanesa Ins Grp,45,40064.0,51047.15619417248,10983.15619417248,10983.15619417248
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,6947,Tenn Farmers Mut,45,97156.0,102922.81059816941,5766.81059816941,5766.81059816941
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,7080,New Jersey Manufacturers Grp,45,481049.0,494112.659329551,13063.659329550981,13063.659329550981
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,715,West Bend Mut Ins Grp,45,32928.0,46661.083128662125,13733.083128662125,13733.083128662125
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,7480,Star Ins Grp,45,0.0,0.0,0.0,0.0
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,7676,Pennsylvania Mfg Asn Ins Co,45,1176.0,804.5883422827947,-371.41165771720534,371.41165771720534
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,8427,Farm Bureau Grp,45,17367.0,15083.930485422352,-2283.069514577648,2283.069514577648
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,8559,Millers Mut Ins Assoc,45,16599.0,20218.859951648457,3619.8599516484574,3619.8599516484574
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,8672,Protective Ins Grp,45,5398.0,5957.435462945216,559.4354629452164,559.4354629452164
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,9466,Lumber Ins Cos,45,0.0,0.0,0.0,0.0
+chain_ladder,chain_ladder_fixed_step2_rules,1997,final_holdout,965,Secura Ins Co,45,30102.0,35802.59941797756,5700.599417977559,5700.599417977559
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10007,Nevada General Ins Co,45,4813.0,7348.263660889563,2535.2636608895627,2535.2636608895627
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10019,Overseas Partners Us Reins Co,45,3519.0,5628.386207338573,2109.3862073385726,2109.3862073385726
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10022,Agway Ins Co,45,5444.0,7567.623976090412,2123.623976090412,2123.623976090412
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10049,All Nation Ins Co,45,3153.0,6813.402414065317,3660.4024140653173,3660.4024140653173
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10204,Consumers Ins Usa Inc,45,375.0,5548.2975839795345,5173.2975839795345,5173.2975839795345
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10308,Antilles Ins Co,45,201.0,5520.092804723707,5319.092804723707,5319.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10336,Usauto Ins Co,45,620.0,5520.092804723707,4900.092804723707,4900.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,1066,Island Ins Cos Grp,45,21332.0,20038.250628917333,-1293.7493710826675,1293.7493710826675
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10783,Cornerstone Natl Ins Co,45,678.0,5548.2975839795345,4870.2975839795345,4870.2975839795345
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,10790,American Vehicle Ins Co,45,3126.0,6277.025229013255,3151.025229013255,3151.025229013255
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,1090,Kentucky Farm Bureau Mut Ins Grp,45,114457.0,161731.09384795497,47274.093847954966,47274.093847954966
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,11037,Eveready Ins Co,45,3840.0,5762.131228373658,1922.131228373658,1922.131228373658
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,11126,Yasuda Fire & Marine Ins Co Of Amer,45,945.0,5520.092804723707,4575.092804723707,4575.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,11150,First Amer Ins Co,45,1147.0,5886.626045779374,4739.626045779374,4739.626045779374
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,11231,Generali Us Branch,45,17202.0,28611.904925833223,11409.904925833223,11409.904925833223
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,11460,Homestead Ins Co,45,1.0,5520.092804723707,5519.092804723707,5519.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,11819,Manhattan Re Ins Co,45,9.0,5520.092804723707,5511.092804723707,5511.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,12360,Ocean Harbor Cas Ins Co,45,9148.0,11299.96996174771,2151.969961747711,2151.969961747711
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,1252,Penn Miller Grp,45,103.0,5520.092804723707,5417.092804723707,5417.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,1279,American Modern Ins Grp Inc,45,556.0,5520.092804723707,4964.092804723707,4964.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13285,Allegheny Cas Co,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13420,Badger Mut Ins Co,45,10355.0,11062.196978626002,707.1969786260015,707.1969786260015
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13439,Partners Mut Ins Co,45,5794.0,6875.94205131601,1081.9420513160103,1081.9420513160103
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13501,Brethren Mut Ins Co,45,11394.0,11911.530915528027,517.5309155280265,517.5309155280265
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13528,Brotherhood Mut Ins Co,45,132.0,5520.092804723707,5388.092804723707,5388.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13587,Chicago Mut Ins Co,45,1474.0,5520.092804723707,4046.0928047237066,4046.0928047237066
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13595,Spartan Ins Co,45,1380.0,6412.223941741065,5032.223941741065,5032.223941741065
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13641,Colorado Farm Bureau Mut Ins Co,45,8173.0,13943.495496025462,5770.495496025462,5770.495496025462
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13781,US Lloyds Ins Co,45,371.0,5520.092804723707,5149.092804723707,5149.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13889,Farmers Mut Ins Co Of NE,45,16145.0,17553.469299061657,1408.4692990616568,1408.4692990616568
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,13943,Fitchburg Mut Ins Co,45,8975.0,10643.56043169385,1668.5604316938498,1668.5604316938498
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14044,Goodville Mut Cas Co,45,3321.0,7579.638702125545,4258.638702125545,4258.638702125545
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14176,Hastings Mut Ins Co,45,22632.0,26045.470422224338,3413.470422224338,3413.470422224338
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14257,IMT Ins Co Mut,45,11906.0,13603.266549427915,1697.2665494279154,1697.2665494279154
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14281,Inland Mut Ins Co,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14311,Interboro Mut Ind Ins Co,45,31089.0,17057.203276508357,-14031.796723491643,14031.796723491643
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14370,Lebanon Mut Ins Co,45,334.0,5520.092804723707,5186.092804723707,5186.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14443,Madison Mut Ins Co,45,8904.0,12450.297026892686,3546.2970268926856,3546.2970268926856
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14550,Wea Prop & Cas Ins Co,45,1439.0,5602.934588918352,4163.934588918352,4163.934588918352
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,14885,Northwest Gf Mut Ins Co,45,-2.0,5520.092804723707,5522.092804723707,5522.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15024,Preferred Mut Ins Co,45,24835.0,25109.07622692907,274.0762269290717,274.0762269290717
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15172,Southern Mut Ins Co,45,184.0,5520.092804723707,5336.092804723707,5336.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15199,Standard Mut Ins Co,45,14386.0,15828.877415899346,1442.8774158993456,1442.8774158993456
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15210,Sterling Ins Co,45,981.0,5520.092804723707,4539.092804723707,4539.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,1538,Farmers Automobile Grp,45,37397.0,45124.663187780534,7727.663187780534,7727.663187780534
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15393,Wisconsin American Mut Ins Co,45,2607.0,6767.648648701144,4160.648648701144,4160.648648701144
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15407,Wolverine Mut Ins Co,45,3466.0,6952.375116571274,3486.375116571274,3486.375116571274
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15660,Motor Club Ins Assoc,45,5897.0,8586.3284161529,2689.328416152901,2689.328416152901
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,15997,Maine Mut Fire Ins Co,45,10218.0,9236.993242949427,-981.0067570505726,981.0067570505726
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,16373,Battle Creek Mut Ins Co,45,707.0,5602.934588918352,4895.934588918352,4895.934588918352
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,16799,Wayne Mut Ins Co,45,2386.0,6532.158674662136,4146.158674662136,4146.158674662136
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,1716,Germania Ins Grp,45,9458.0,15992.34303010873,6534.34303010873,6534.34303010873
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,17299,Mennonite Mut Ins Co,45,357.0,5520.092804723707,5163.092804723707,5163.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,1767,State Farm Mut Grp,45,11561327.0,11864084.957141196,302757.95714119636,302757.95714119636
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,17884,German Mut Ins Co,45,1578.0,6056.664434005376,4478.664434005376,4478.664434005376
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,18163,Cooperativa D Seguros Multiples PR,45,11364.0,29889.54606210606,18525.54606210606,18525.54606210606
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,18309,Pioneer State Mut Ins Co,45,1839.0,5520.092804723707,3681.0928047237066,3681.0928047237066
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,18380,Pacific Ind Ins Co,45,353.0,5717.8360845981615,5364.8360845981615,5364.8360845981615
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,18538,Bancinsure Inc,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,18686,Co-Operative Ins Co,45,652.0,5535.068125924083,4883.068125924083,4883.068125924083
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,18791,Virginia Mut Ins Co,45,12041.0,12360.847149633097,319.8471496330967,319.8471496330967
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,19020,Bell United Ins Co,45,1590.0,5886.626045779374,4296.626045779374,4296.626045779374
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,19119,National Unity Ins Co,45,1009.0,5548.2975839795345,4539.2975839795345,4539.2975839795345
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,19780,Springfield Fire & Cas Co,45,1104.0,5520.092804723707,4416.092804723707,4416.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,2003,United Services Automobile Asn Grp,45,1745835.0,1755564.9604046384,9729.960404638434,9729.960404638434
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,20430,Harbor Ins Co,45,467.0,5717.8360845981615,5250.8360845981615,5250.8360845981615
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,20800,Southland Lloyds Ins Co,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,21172,Vanliner Ins Co,45,277.0,5548.297583979534,5271.297583979534,5271.297583979534
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,2143,Farmers Alliance Mut & Affiliates,45,13411.0,17410.421482097227,3999.4214820972265,3999.4214820972265
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,2208,Oklahoma Farm Grp,45,22151.0,41788.8610092148,19637.8610092148,19637.8610092148
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,22390,Wellington Ins Co,45,1157.0,7194.460160879151,6037.460160879151,6037.460160879151
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,2259,Occidental Fire & Cas Co Grp,45,4049.0,9015.82632365164,4966.8263236516395,4966.8263236516395
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,23574,Midwest Family Mut Ins Co,45,2566.0,5994.91944839424,3428.91944839424,3428.91944839424
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,23663,National American Ins Co,45,3777.0,10861.168065866123,7084.168065866123,7084.168065866123
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,23876,Mapfre Reins Corp,45,1841.0,6242.185553515063,4401.185553515063,4401.185553515063
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,25275,State-Wide Ins Co,45,25183.0,16270.004074662958,-8912.995925337042,8912.995925337042
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,25755,Peachtree Cas Ins Co,45,2171.0,6921.755460134182,4750.755460134182,4750.755460134182
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,26077,Lancer Ins Co,45,2842.0,5602.934588918352,2760.9345889183523,2760.9345889183523
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,266,Public Underwriters Grp,45,31633.0,33386.179305749174,1753.179305749174,1753.179305749174
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,26808,Gulf States Ins Co,45,415.0,5520.092804723707,5105.092804723707,5105.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,26905,Century-Natl Ins Co,45,1670.0,5717.8360845981615,4047.8360845981615,4047.8360845981615
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,27022,Wisconsin Mut Ins Co,45,9748.0,9955.030116950285,207.03011695028545,207.03011695028545
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,27065,Rockford Mut Ins Co,45,5866.0,8656.868484258404,2790.8684842584044,2790.8684842584044
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,27499,Southwest General Ins Co,45,390.0,5520.092804723707,5130.092804723707,5130.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,27766,Missouri Valley Mut Ins Co,45,152.0,5520.092804723707,5368.092804723707,5368.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,27980,Federated Natl Ins Co,45,4075.0,8807.455768819507,4732.455768819507,4732.455768819507
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,29297,Home State Cnty Mut Ins Co,45,1145.0,6495.06572593571,5350.06572593571,5350.06572593571
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,29378,Old American Cty Mut Fire Ins Co,45,936.0,5668.813146959168,4732.813146959168,4732.813146959168
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,29440,Mountain West Farm Bu Mut Ins Co,45,16397.0,13186.057030250186,-3210.9429697498144,3210.9429697498144
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,31062,IFA Ins Co,45,21543.0,19546.597848903202,-1996.4021510967978,1996.4021510967978
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,3131,Aegis Grp,45,29.0,5520.092804723707,5491.092804723707,5491.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,31550,Haulers Ins Co Inc,45,2307.0,7883.009975694708,5576.009975694708,5576.009975694708
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,31810,Middle States Ins Co Inc,45,-53.0,6277.025229013255,6330.025229013255,6330.025229013255
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,32301,Nichido Fire & Marine Ins Co Ltd,45,106.0,5520.092804723707,5414.092804723707,5414.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,32387,Star Cas Ins Co,45,1958.0,6178.684730775828,4220.684730775828,4220.684730775828
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,3240,NC Farm Bureau Ins Grp,45,135891.0,177740.55549232144,41849.55549232144,41849.55549232144
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,32743,Alliance Mut Ins Co,45,704.0,5535.068125924083,4831.068125924083,4831.068125924083
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,33499,Dorinco Rein Co,45,45774.0,36549.794003978765,-9224.205996021235,9224.205996021235
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,33545,Seminole Cas Ins Co,45,3250.0,7376.102565060466,4126.102565060466,4126.102565060466
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,34509,Rider Ins Co,45,2797.0,5762.131228373658,2965.131228373658,2965.131228373658
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,34525,First American Specilaty Ins Co,45,479.0,5520.092804723707,5041.092804723707,5041.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,34592,Nodak Mut Ins Co,45,11366.0,11927.87153810942,561.8715381094207,561.8715381094207
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,34606,Center Mut Ins Co,45,2706.0,5914.830825035201,3208.830825035201,3208.830825035201
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,3492,Florists Mut Ins Grp,45,10.0,5520.092804723707,5510.092804723707,5510.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,35173,Agency Ins Co Of MD Inc,45,4355.0,8336.605020006122,3981.605020006122,3981.605020006122
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,353,Celina Mut Grp,45,10244.0,17453.264072169226,7209.264072169226,7209.264072169226
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,35408,Sirius Amer Ins Co,45,3198.0,7056.819372086382,3858.819372086382,3858.819372086382
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,37028,New Jersey Citizens United Rcp Exch,45,12955.0,9877.63067672944,-3077.369323270559,3077.369323270559
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,37486,National Automotive Ins,45,633.0,5520.092804723707,4887.092804723707,4887.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,37850,Pacific Specialty Ins Co,45,4518.0,6900.776033782558,2382.7760337825584,2382.7760337825584
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,388,Federal Ins Co Grp,45,137642.0,219501.02229220688,81859.02229220688,81859.02229220688
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,38997,Nissan Fire & Marine Ins Co Us Br,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,39381,Adriatic Ins Co,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,40223,Baltica-Skandinavia Rein Co Of Amer,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,40550,Pacific Pioneer Ins Co,45,6405.0,8336.605020006122,1931.6050200061218,1931.6050200061218
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,40568,Seguros Triples Inc,45,987.0,5548.2975839795345,4561.2975839795345,4561.2975839795345
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,40720,Interstate Auto Ins Co Inc,45,199.0,5520.092804723707,5321.092804723707,5321.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,41041,Auto Club South Ins Co,45,2416.0,6569.083914009709,4153.083914009709,4153.083914009709
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,41459,Armed Forces Ins Exchange,45,395.0,5520.092804723707,5125.092804723707,5125.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,41700,Southern Group Ind Inc,45,4802.0,10310.410866464248,5508.410866464248,5508.410866464248
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,42439,Toa-Re Ins Co Of Amer,45,14684.0,10274.303560600489,-4409.696439399511,4409.696439399511
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,42552,Nova Cas Co,45,107.0,5520.092804723707,5413.092804723707,5413.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,42749,Traders Ins Co,45,1851.0,5736.679609953439,3885.6796099534386,3885.6796099534386
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,42846,Atlantic Cas Ins Co,45,4415.0,9683.28663912456,5268.286639124561,5268.286639124561
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,43,IDS Property Cas Ins Co,45,50141.0,46604.117849787835,-3536.8821502121646,3536.8821502121646
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,43354,San Antonio Reins Co,45,43.0,5520.092804723707,5477.092804723707,5477.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,43494,American Hallmark Ins Co Of TX,45,4323.0,10192.952958293286,5869.952958293286,5869.952958293286
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,460,Buckeye Ins Grp,45,2546.0,5668.813146959168,3122.813146959168,3122.813146959168
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,4839,FL Farm Bureau Grp,45,294557.0,873601.9030483548,579044.9030483548,579044.9030483548
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,5185,Grinnell Mut Grp,45,38267.0,41196.174104514226,2929.174104514226,2929.174104514226
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,5320,Cameron Mut Grp,45,7963.0,10776.711510180983,2813.711510180983,2813.711510180983
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,5690,Farmers Mtl Hail Ins Co Of Ia Grp,45,2448.0,6385.318631628121,3937.318631628121,3937.318631628121
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,620,Employers Mut Co Of Des Moines,45,68330.0,77052.60772038995,8722.607720389948,8722.607720389948
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,671,Farm Bureau Of MI Grp,45,49957.0,56237.16260038016,6280.1626003801575,6280.1626003801575
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,6807,Amerisafe Grp,45,572.0,5602.934588918353,5030.934588918353,5030.934588918353
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,692,Wawanesa Ins Grp,45,40064.0,72626.20657016551,32562.20657016551,32562.20657016551
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,6947,Tenn Farmers Mut,45,97156.0,148738.93468818662,51582.93468818662,51582.93468818662
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,7080,New Jersey Manufacturers Grp,45,481049.0,209408.68554146122,-271640.3144585388,271640.3144585388
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,715,West Bend Mut Ins Grp,45,32928.0,29771.929111437552,-3156.070888562448,3156.070888562448
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,7480,Star Ins Grp,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,7676,Pennsylvania Mfg Asn Ins Co,45,1176.0,5602.934588918352,4426.934588918352,4426.934588918352
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,8427,Farm Bureau Grp,45,17367.0,24738.889264465655,7371.889264465655,7371.889264465655
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,8559,Millers Mut Ins Assoc,45,16599.0,17321.290928689876,722.2909286898757,722.2909286898757
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,8672,Protective Ins Grp,45,5398.0,8368.998224277651,2970.9982242776514,2970.9982242776514
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,9466,Lumber Ins Cos,45,0.0,5520.092804723707,5520.092804723707,5520.092804723707
+gradient_boosting,boosting_200_depth2_leaf5,1997,final_holdout,965,Secura Ins Co,45,30102.0,28796.23555989027,-1305.7644401097314,1305.7644401097314
+linear_regression,linear_intercept,1997,final_holdout,10007,Nevada General Ins Co,45,4813.0,-66470.25006586406,-71283.25006586406,71283.25006586406
+linear_regression,linear_intercept,1997,final_holdout,10019,Overseas Partners Us Reins Co,45,3519.0,-67852.75423596075,-71371.75423596075,71371.75423596075
+linear_regression,linear_intercept,1997,final_holdout,10022,Agway Ins Co,45,5444.0,-70144.65995225185,-75588.65995225185,75588.65995225185
+linear_regression,linear_intercept,1997,final_holdout,10049,All Nation Ins Co,45,3153.0,-75770.69015588606,-78923.69015588606,78923.69015588606
+linear_regression,linear_intercept,1997,final_holdout,10204,Consumers Ins Usa Inc,45,375.0,-68491.23524484395,-68866.23524484395,68866.23524484395
+linear_regression,linear_intercept,1997,final_holdout,10308,Antilles Ins Co,45,201.0,-69103.66631661444,-69304.66631661444,69304.66631661444
+linear_regression,linear_intercept,1997,final_holdout,10336,Usauto Ins Co,45,620.0,-68548.25716681055,-69168.25716681055,69168.25716681055
+linear_regression,linear_intercept,1997,final_holdout,1066,Island Ins Cos Grp,45,21332.0,-73149.21676876157,-94481.21676876157,94481.21676876157
+linear_regression,linear_intercept,1997,final_holdout,10783,Cornerstone Natl Ins Co,45,678.0,-68558.65569494173,-69236.65569494173,69236.65569494173
+linear_regression,linear_intercept,1997,final_holdout,10790,American Vehicle Ins Co,45,3126.0,-79316.44904663815,-82442.44904663815,82442.44904663815
+linear_regression,linear_intercept,1997,final_holdout,1090,Kentucky Farm Bureau Mut Ins Grp,45,114457.0,-52007.31774633395,-166464.31774633395,166464.31774633395
+linear_regression,linear_intercept,1997,final_holdout,11037,Eveready Ins Co,45,3840.0,-69266.23419279592,-73106.23419279592,73106.23419279592
+linear_regression,linear_intercept,1997,final_holdout,11126,Yasuda Fire & Marine Ins Co Of Amer,45,945.0,-68992.60324932325,-69937.60324932325,69937.60324932325
+linear_regression,linear_intercept,1997,final_holdout,11150,First Amer Ins Co,45,1147.0,-70483.26265949006,-71630.26265949006,71630.26265949006
+linear_regression,linear_intercept,1997,final_holdout,11231,Generali Us Branch,45,17202.0,-70758.6989827602,-87960.6989827602,87960.6989827602
+linear_regression,linear_intercept,1997,final_holdout,11460,Homestead Ins Co,45,1.0,-69441.3918180817,-69442.3918180817,69442.3918180817
+linear_regression,linear_intercept,1997,final_holdout,11819,Manhattan Re Ins Co,45,9.0,-69025.41899582607,-69034.41899582607,69034.41899582607
+linear_regression,linear_intercept,1997,final_holdout,12360,Ocean Harbor Cas Ins Co,45,9148.0,-60751.536619001825,-69899.53661900182,69899.53661900182
+linear_regression,linear_intercept,1997,final_holdout,1252,Penn Miller Grp,45,103.0,-69227.71746121514,-69330.71746121514,69330.71746121514
+linear_regression,linear_intercept,1997,final_holdout,1279,American Modern Ins Grp Inc,45,556.0,-68812.36981067318,-69368.36981067318,69368.36981067318
+linear_regression,linear_intercept,1997,final_holdout,13285,Allegheny Cas Co,45,0.0,-69094.25839905137,-69094.25839905137,69094.25839905137
+linear_regression,linear_intercept,1997,final_holdout,13420,Badger Mut Ins Co,45,10355.0,-65714.62099804194,-76069.62099804194,76069.62099804194
+linear_regression,linear_intercept,1997,final_holdout,13439,Partners Mut Ins Co,45,5794.0,-68119.09778023785,-73913.09778023785,73913.09778023785
+linear_regression,linear_intercept,1997,final_holdout,13501,Brethren Mut Ins Co,45,11394.0,-67068.7015969805,-78462.7015969805,78462.7015969805
+linear_regression,linear_intercept,1997,final_holdout,13528,Brotherhood Mut Ins Co,45,132.0,-68912.17565312666,-69044.17565312666,69044.17565312666
+linear_regression,linear_intercept,1997,final_holdout,13587,Chicago Mut Ins Co,45,1474.0,-68577.34488662318,-70051.34488662318,70051.34488662318
+linear_regression,linear_intercept,1997,final_holdout,13595,Spartan Ins Co,45,1380.0,-67819.84269106261,-69199.84269106261,69199.84269106261
+linear_regression,linear_intercept,1997,final_holdout,13641,Colorado Farm Bureau Mut Ins Co,45,8173.0,-66176.06498910897,-74349.06498910897,74349.06498910897
+linear_regression,linear_intercept,1997,final_holdout,13781,US Lloyds Ins Co,45,371.0,-69081.75874022242,-69452.75874022242,69452.75874022242
+linear_regression,linear_intercept,1997,final_holdout,13889,Farmers Mut Ins Co Of NE,45,16145.0,-65106.603049668374,-81251.60304966837,81251.60304966837
+linear_regression,linear_intercept,1997,final_holdout,13943,Fitchburg Mut Ins Co,45,8975.0,-63317.3620907435,-72292.3620907435,72292.3620907435
+linear_regression,linear_intercept,1997,final_holdout,14044,Goodville Mut Cas Co,45,3321.0,-69370.44030079759,-72691.44030079759,72691.44030079759
+linear_regression,linear_intercept,1997,final_holdout,14176,Hastings Mut Ins Co,45,22632.0,-64375.57799433015,-87007.57799433015,87007.57799433015
+linear_regression,linear_intercept,1997,final_holdout,14257,IMT Ins Co Mut,45,11906.0,-69390.60404211556,-81296.60404211556,81296.60404211556
+linear_regression,linear_intercept,1997,final_holdout,14281,Inland Mut Ins Co,45,0.0,-69025.41628392968,-69025.41628392968,69025.41628392968
+linear_regression,linear_intercept,1997,final_holdout,14311,Interboro Mut Ind Ins Co,45,31089.0,-62274.425361973554,-93363.42536197355,93363.42536197355
+linear_regression,linear_intercept,1997,final_holdout,14370,Lebanon Mut Ins Co,45,334.0,-68829.29391215992,-69163.29391215992,69163.29391215992
+linear_regression,linear_intercept,1997,final_holdout,14443,Madison Mut Ins Co,45,8904.0,-69399.51964240002,-78303.51964240002,78303.51964240002
+linear_regression,linear_intercept,1997,final_holdout,14550,Wea Prop & Cas Ins Co,45,1439.0,-68078.40142217951,-69517.40142217951,69517.40142217951
+linear_regression,linear_intercept,1997,final_holdout,14885,Northwest Gf Mut Ins Co,45,-2.0,-69026.37397017832,-69024.37397017832,69024.37397017832
+linear_regression,linear_intercept,1997,final_holdout,15024,Preferred Mut Ins Co,45,24835.0,-61913.669044944494,-86748.66904494449,86748.66904494449
+linear_regression,linear_intercept,1997,final_holdout,15172,Southern Mut Ins Co,45,184.0,-68879.43492135222,-69063.43492135222,69063.43492135222
+linear_regression,linear_intercept,1997,final_holdout,15199,Standard Mut Ins Co,45,14386.0,-66966.98640609255,-81352.98640609255,81352.98640609255
+linear_regression,linear_intercept,1997,final_holdout,15210,Sterling Ins Co,45,981.0,-68688.30062915251,-69669.30062915251,69669.30062915251
+linear_regression,linear_intercept,1997,final_holdout,1538,Farmers Automobile Grp,45,37397.0,-63752.08188510305,-101149.08188510305,101149.08188510305
+linear_regression,linear_intercept,1997,final_holdout,15393,Wisconsin American Mut Ins Co,45,2607.0,-67563.07558959883,-70170.07558959883,70170.07558959883
+linear_regression,linear_intercept,1997,final_holdout,15407,Wolverine Mut Ins Co,45,3466.0,-68249.23680383498,-71715.23680383498,71715.23680383498
+linear_regression,linear_intercept,1997,final_holdout,15660,Motor Club Ins Assoc,45,5897.0,-69397.22167536229,-75294.22167536229,75294.22167536229
+linear_regression,linear_intercept,1997,final_holdout,15997,Maine Mut Fire Ins Co,45,10218.0,-66507.0752173582,-76725.0752173582,76725.0752173582
+linear_regression,linear_intercept,1997,final_holdout,16373,Battle Creek Mut Ins Co,45,707.0,-69206.26441019934,-69913.26441019934,69913.26441019934
+linear_regression,linear_intercept,1997,final_holdout,16799,Wayne Mut Ins Co,45,2386.0,-70122.21265152503,-72508.21265152503,72508.21265152503
+linear_regression,linear_intercept,1997,final_holdout,1716,Germania Ins Grp,45,9458.0,-66587.3561669206,-76045.3561669206,76045.3561669206
+linear_regression,linear_intercept,1997,final_holdout,17299,Mennonite Mut Ins Co,45,357.0,-68601.9925712304,-68958.9925712304,68958.9925712304
+linear_regression,linear_intercept,1997,final_holdout,1767,State Farm Mut Grp,45,11561327.0,322521.06026120804,-11238805.939738791,11238805.939738791
+linear_regression,linear_intercept,1997,final_holdout,17884,German Mut Ins Co,45,1578.0,-68842.899546961,-70420.899546961,70420.899546961
+linear_regression,linear_intercept,1997,final_holdout,18163,Cooperativa D Seguros Multiples PR,45,11364.0,-66026.45369276871,-77390.45369276871,77390.45369276871
+linear_regression,linear_intercept,1997,final_holdout,18309,Pioneer State Mut Ins Co,45,1839.0,-68570.8769004868,-70409.8769004868,70409.8769004868
+linear_regression,linear_intercept,1997,final_holdout,18380,Pacific Ind Ins Co,45,353.0,-68510.68796726486,-68863.68796726486,68863.68796726486
+linear_regression,linear_intercept,1997,final_holdout,18538,Bancinsure Inc,45,0.0,-69025.25235580362,-69025.25235580362,69025.25235580362
+linear_regression,linear_intercept,1997,final_holdout,18686,Co-Operative Ins Co,45,652.0,-68508.28004973271,-69160.28004973271,69160.28004973271
+linear_regression,linear_intercept,1997,final_holdout,18791,Virginia Mut Ins Co,45,12041.0,-68206.36763001038,-80247.36763001038,80247.36763001038
+linear_regression,linear_intercept,1997,final_holdout,19020,Bell United Ins Co,45,1590.0,-67640.87456460486,-69230.87456460486,69230.87456460486
+linear_regression,linear_intercept,1997,final_holdout,19119,National Unity Ins Co,45,1009.0,-68589.52958534079,-69598.52958534079,69598.52958534079
+linear_regression,linear_intercept,1997,final_holdout,19780,Springfield Fire & Cas Co,45,1104.0,-68748.69219284756,-69852.69219284756,69852.69219284756
+linear_regression,linear_intercept,1997,final_holdout,2003,United Services Automobile Asn Grp,45,1745835.0,-14079.656800100733,-1759914.6568001008,1759914.6568001008
+linear_regression,linear_intercept,1997,final_holdout,20430,Harbor Ins Co,45,467.0,-68775.03510584644,-69242.03510584644,69242.03510584644
+linear_regression,linear_intercept,1997,final_holdout,20800,Southland Lloyds Ins Co,45,0.0,-69028.17453305652,-69028.17453305652,69028.17453305652
+linear_regression,linear_intercept,1997,final_holdout,21172,Vanliner Ins Co,45,277.0,-70484.93424066578,-70761.93424066578,70761.93424066578
+linear_regression,linear_intercept,1997,final_holdout,2143,Farmers Alliance Mut & Affiliates,45,13411.0,-70627.22838782816,-84038.22838782816,84038.22838782816
+linear_regression,linear_intercept,1997,final_holdout,2208,Oklahoma Farm Grp,45,22151.0,-65518.64440026129,-87669.64440026128,87669.64440026128
+linear_regression,linear_intercept,1997,final_holdout,22390,Wellington Ins Co,45,1157.0,-66749.09998210747,-67906.09998210747,67906.09998210747
+linear_regression,linear_intercept,1997,final_holdout,2259,Occidental Fire & Cas Co Grp,45,4049.0,-69058.57562567081,-73107.57562567081,73107.57562567081
+linear_regression,linear_intercept,1997,final_holdout,23574,Midwest Family Mut Ins Co,45,2566.0,-68886.87690237116,-71452.87690237116,71452.87690237116
+linear_regression,linear_intercept,1997,final_holdout,23663,National American Ins Co,45,3777.0,-64749.47230565929,-68526.47230565929,68526.47230565929
+linear_regression,linear_intercept,1997,final_holdout,23876,Mapfre Reins Corp,45,1841.0,-71012.85881507483,-72853.85881507483,72853.85881507483
+linear_regression,linear_intercept,1997,final_holdout,25275,State-Wide Ins Co,45,25183.0,-64520.466102762504,-89703.4661027625,89703.4661027625
+linear_regression,linear_intercept,1997,final_holdout,25755,Peachtree Cas Ins Co,45,2171.0,-70161.98817526488,-72332.98817526488,72332.98817526488
+linear_regression,linear_intercept,1997,final_holdout,26077,Lancer Ins Co,45,2842.0,-68182.68283487656,-71024.68283487656,71024.68283487656
+linear_regression,linear_intercept,1997,final_holdout,266,Public Underwriters Grp,45,31633.0,-62781.34142892033,-94414.34142892034,94414.34142892034
+linear_regression,linear_intercept,1997,final_holdout,26808,Gulf States Ins Co,45,415.0,-69369.38085015913,-69784.38085015913,69784.38085015913
+linear_regression,linear_intercept,1997,final_holdout,26905,Century-Natl Ins Co,45,1670.0,-67817.90785894493,-69487.90785894493,69487.90785894493
+linear_regression,linear_intercept,1997,final_holdout,27022,Wisconsin Mut Ins Co,45,9748.0,-66584.90600451853,-76332.90600451853,76332.90600451853
+linear_regression,linear_intercept,1997,final_holdout,27065,Rockford Mut Ins Co,45,5866.0,-68309.22502932331,-74175.22502932331,74175.22502932331
+linear_regression,linear_intercept,1997,final_holdout,27499,Southwest General Ins Co,45,390.0,-69122.9182032574,-69512.9182032574,69512.9182032574
+linear_regression,linear_intercept,1997,final_holdout,27766,Missouri Valley Mut Ins Co,45,152.0,-68958.75316103923,-69110.75316103923,69110.75316103923
+linear_regression,linear_intercept,1997,final_holdout,27980,Federated Natl Ins Co,45,4075.0,-67578.81515800448,-71653.81515800448,71653.81515800448
+linear_regression,linear_intercept,1997,final_holdout,29297,Home State Cnty Mut Ins Co,45,1145.0,-68035.23546823153,-69180.23546823153,69180.23546823153
+linear_regression,linear_intercept,1997,final_holdout,29378,Old American Cty Mut Fire Ins Co,45,936.0,-69132.36626388619,-70068.36626388619,70068.36626388619
+linear_regression,linear_intercept,1997,final_holdout,29440,Mountain West Farm Bu Mut Ins Co,45,16397.0,-65244.37822213706,-81641.37822213705,81641.37822213705
+linear_regression,linear_intercept,1997,final_holdout,31062,IFA Ins Co,45,21543.0,-61432.75242888249,-82975.7524288825,82975.7524288825
+linear_regression,linear_intercept,1997,final_holdout,3131,Aegis Grp,45,29.0,-69088.7407406047,-69117.7407406047,69117.7407406047
+linear_regression,linear_intercept,1997,final_holdout,31550,Haulers Ins Co Inc,45,2307.0,-69637.76218518865,-71944.76218518865,71944.76218518865
+linear_regression,linear_intercept,1997,final_holdout,31810,Middle States Ins Co Inc,45,-53.0,-70027.91941621325,-69974.91941621325,69974.91941621325
+linear_regression,linear_intercept,1997,final_holdout,32301,Nichido Fire & Marine Ins Co Ltd,45,106.0,-68796.39780309518,-68902.39780309518,68902.39780309518
+linear_regression,linear_intercept,1997,final_holdout,32387,Star Cas Ins Co,45,1958.0,-69726.08360819174,-71684.08360819174,71684.08360819174
+linear_regression,linear_intercept,1997,final_holdout,3240,NC Farm Bureau Ins Grp,45,135891.0,-39755.97284079532,-175646.97284079532,175646.97284079532
+linear_regression,linear_intercept,1997,final_holdout,32743,Alliance Mut Ins Co,45,704.0,-69245.18884689754,-69949.18884689754,69949.18884689754
+linear_regression,linear_intercept,1997,final_holdout,33499,Dorinco Rein Co,45,45774.0,-52028.10957408179,-97802.10957408178,97802.10957408178
+linear_regression,linear_intercept,1997,final_holdout,33545,Seminole Cas Ins Co,45,3250.0,-68776.17126644784,-72026.17126644784,72026.17126644784
+linear_regression,linear_intercept,1997,final_holdout,34509,Rider Ins Co,45,2797.0,-68636.19428797682,-71433.19428797682,71433.19428797682
+linear_regression,linear_intercept,1997,final_holdout,34525,First American Specilaty Ins Co,45,479.0,-69980.10272372753,-70459.10272372753,70459.10272372753
+linear_regression,linear_intercept,1997,final_holdout,34592,Nodak Mut Ins Co,45,11366.0,-66864.67838639393,-78230.67838639393,78230.67838639393
+linear_regression,linear_intercept,1997,final_holdout,34606,Center Mut Ins Co,45,2706.0,-68617.80925125514,-71323.80925125514,71323.80925125514
+linear_regression,linear_intercept,1997,final_holdout,3492,Florists Mut Ins Grp,45,10.0,-69021.93277176082,-69031.93277176082,69031.93277176082
+linear_regression,linear_intercept,1997,final_holdout,35173,Agency Ins Co Of MD Inc,45,4355.0,-68856.62422296277,-73211.62422296277,73211.62422296277
+linear_regression,linear_intercept,1997,final_holdout,353,Celina Mut Grp,45,10244.0,-69114.05177491251,-79358.05177491251,79358.05177491251
+linear_regression,linear_intercept,1997,final_holdout,35408,Sirius Amer Ins Co,45,3198.0,-69796.6989619564,-72994.6989619564,72994.6989619564
+linear_regression,linear_intercept,1997,final_holdout,37028,New Jersey Citizens United Rcp Exch,45,12955.0,-63027.99628900307,-75982.99628900307,75982.99628900307
+linear_regression,linear_intercept,1997,final_holdout,37486,National Automotive Ins,45,633.0,-68867.38785096532,-69500.38785096532,69500.38785096532
+linear_regression,linear_intercept,1997,final_holdout,37850,Pacific Specialty Ins Co,45,4518.0,-67741.40210338324,-72259.40210338324,72259.40210338324
+linear_regression,linear_intercept,1997,final_holdout,388,Federal Ins Co Grp,45,137642.0,38987.71204561417,-98654.28795438583,98654.28795438583
+linear_regression,linear_intercept,1997,final_holdout,38997,Nissan Fire & Marine Ins Co Us Br,45,0.0,-69248.42818175179,-69248.42818175179,69248.42818175179
+linear_regression,linear_intercept,1997,final_holdout,39381,Adriatic Ins Co,45,0.0,-69025.3226107148,-69025.3226107148,69025.3226107148
+linear_regression,linear_intercept,1997,final_holdout,40223,Baltica-Skandinavia Rein Co Of Amer,45,0.0,-69025.25235580362,-69025.25235580362,69025.25235580362
+linear_regression,linear_intercept,1997,final_holdout,40550,Pacific Pioneer Ins Co,45,6405.0,-64499.32018466483,-70904.32018466483,70904.32018466483
+linear_regression,linear_intercept,1997,final_holdout,40568,Seguros Triples Inc,45,987.0,-68750.85740600836,-69737.85740600836,69737.85740600836
+linear_regression,linear_intercept,1997,final_holdout,40720,Interstate Auto Ins Co Inc,45,199.0,-68776.59983008888,-68975.59983008888,68975.59983008888
+linear_regression,linear_intercept,1997,final_holdout,41041,Auto Club South Ins Co,45,2416.0,-68777.16719332786,-71193.16719332786,71193.16719332786
+linear_regression,linear_intercept,1997,final_holdout,41459,Armed Forces Ins Exchange,45,395.0,-68811.91914647569,-69206.91914647569,69206.91914647569
+linear_regression,linear_intercept,1997,final_holdout,41700,Southern Group Ind Inc,45,4802.0,-64167.10510804473,-68969.10510804472,68969.10510804472
+linear_regression,linear_intercept,1997,final_holdout,42439,Toa-Re Ins Co Of Amer,45,14684.0,-68790.76608475875,-83474.76608475875,83474.76608475875
+linear_regression,linear_intercept,1997,final_holdout,42552,Nova Cas Co,45,107.0,-69532.01721751163,-69639.01721751163,69639.01721751163
+linear_regression,linear_intercept,1997,final_holdout,42749,Traders Ins Co,45,1851.0,-69073.79380976308,-70924.79380976308,70924.79380976308
+linear_regression,linear_intercept,1997,final_holdout,42846,Atlantic Cas Ins Co,45,4415.0,-66972.92581095961,-71387.92581095961,71387.92581095961
+linear_regression,linear_intercept,1997,final_holdout,43,IDS Property Cas Ins Co,45,50141.0,-61982.22773939367,-112123.22773939367,112123.22773939367
+linear_regression,linear_intercept,1997,final_holdout,43354,San Antonio Reins Co,45,43.0,-69294.28694089393,-69337.28694089393,69337.28694089393
+linear_regression,linear_intercept,1997,final_holdout,43494,American Hallmark Ins Co Of TX,45,4323.0,-67664.5634375506,-71987.5634375506,71987.5634375506
+linear_regression,linear_intercept,1997,final_holdout,460,Buckeye Ins Grp,45,2546.0,-68548.0874278791,-71094.0874278791,71094.0874278791
+linear_regression,linear_intercept,1997,final_holdout,4839,FL Farm Bureau Grp,45,294557.0,-71063.3449785007,-365620.3449785007,365620.3449785007
+linear_regression,linear_intercept,1997,final_holdout,5185,Grinnell Mut Grp,45,38267.0,-62485.19035457879,-100752.1903545788,100752.1903545788
+linear_regression,linear_intercept,1997,final_holdout,5320,Cameron Mut Grp,45,7963.0,-72516.18336881817,-80479.18336881817,80479.18336881817
+linear_regression,linear_intercept,1997,final_holdout,5690,Farmers Mtl Hail Ins Co Of Ia Grp,45,2448.0,-68468.75026663665,-70916.75026663665,70916.75026663665
+linear_regression,linear_intercept,1997,final_holdout,620,Employers Mut Co Of Des Moines,45,68330.0,-66410.85918431112,-134740.85918431112,134740.85918431112
+linear_regression,linear_intercept,1997,final_holdout,671,Farm Bureau Of MI Grp,45,49957.0,-53123.180021253866,-103080.18002125387,103080.18002125387
+linear_regression,linear_intercept,1997,final_holdout,6807,Amerisafe Grp,45,572.0,-69982.25037976382,-70554.25037976382,70554.25037976382
+linear_regression,linear_intercept,1997,final_holdout,692,Wawanesa Ins Grp,45,40064.0,-56342.50193289068,-96406.50193289068,96406.50193289068
+linear_regression,linear_intercept,1997,final_holdout,6947,Tenn Farmers Mut,45,97156.0,-53107.476141149535,-150263.47614114953,150263.47614114953
+linear_regression,linear_intercept,1997,final_holdout,7080,New Jersey Manufacturers Grp,45,481049.0,41692.832402257576,-439356.1675977424,439356.1675977424
+linear_regression,linear_intercept,1997,final_holdout,715,West Bend Mut Ins Grp,45,32928.0,-58785.181410462515,-91713.18141046251,91713.18141046251
+linear_regression,linear_intercept,1997,final_holdout,7480,Star Ins Grp,45,0.0,-69028.06255225035,-69028.06255225035,69028.06255225035
+linear_regression,linear_intercept,1997,final_holdout,7676,Pennsylvania Mfg Asn Ins Co,45,1176.0,-68452.00502960189,-69628.00502960189,69628.00502960189
+linear_regression,linear_intercept,1997,final_holdout,8427,Farm Bureau Grp,45,17367.0,-66994.80215538961,-84361.80215538961,84361.80215538961
+linear_regression,linear_intercept,1997,final_holdout,8559,Millers Mut Ins Assoc,45,16599.0,-68587.05277981678,-85186.05277981678,85186.05277981678
+linear_regression,linear_intercept,1997,final_holdout,8672,Protective Ins Grp,45,5398.0,-64433.29600089378,-69831.29600089378,69831.29600089378
+linear_regression,linear_intercept,1997,final_holdout,9466,Lumber Ins Cos,45,0.0,-69025.27577410734,-69025.27577410734,69025.27577410734
+linear_regression,linear_intercept,1997,final_holdout,965,Secura Ins Co,45,30102.0,-75222.2703616481,-105324.2703616481,105324.2703616481

@@ -1,0 +1,46 @@
+{
+  "status": "structural_checks_passed_with_modeling_flags",
+  "rows": 14600,
+  "columns": 13,
+  "entities": 146,
+  "single_entities": 109,
+  "group_entities": 37,
+  "accident_years": [
+    1988,
+    1997
+  ],
+  "calendar_years": [
+    1988,
+    2006
+  ],
+  "development_lags": [
+    1,
+    10
+  ],
+  "missing_cells": 0,
+  "duplicate_keys": 0,
+  "calendar_mismatches": 0,
+  "complete_10_by_10_grids": 146,
+  "observed_cells_1997": 8030,
+  "holdout_cells_before_model_eligibility": 6570,
+  "observed_negative_increments": 171,
+  "entities_with_observed_negative_increments": 73,
+  "observed_negative_cumulative_paid": 6,
+  "observed_zero_cumulative_paid": 1883,
+  "zero_net_premium_entity_accident_years": 270,
+  "negative_net_premium_entity_accident_years": 7,
+  "premium_identity_mismatches_entity_accident_years": 34,
+  "max_absolute_premium_identity_difference_source_units": 1,
+  "all_observed_paid_zero_entities": 1,
+  "excluded_entities_at_intake": 0,
+  "checks": {
+    "numeric_integer_parse": "pass",
+    "entity_metadata_stable": "pass",
+    "premiums_stable_across_lags": "pass",
+    "observed_increment_reconciliation": "pass",
+    "csv_duckdb_all_values_equal": "pass",
+    "python_sql_observed_increments_equal": "pass",
+    "posted_reserve_native_grain": "pass"
+  },
+  "holdout_policy": "Structural/type/staging checks only; no payment outcome summaries or model scoring. Eligibility pending."
+}

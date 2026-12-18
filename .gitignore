@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Source redistribution permission has not been established.
+data/raw/
+data/processed/
+tmp/
+**/.pbi/
+

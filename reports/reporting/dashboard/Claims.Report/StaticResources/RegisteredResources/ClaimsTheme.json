@@ -1,0 +1,29 @@
+{
+  "name": "Claims Review",
+  "dataColors": [
+    "#0D9488",
+    "#2563EB",
+    "#DC6843",
+    "#7C3AED"
+  ],
+  "background": "#F3F6FA",
+  "foreground": "#162D46",
+  "tableAccent": "#0D9488",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#162D46"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#52647A"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#162D46"
+    }
+  }
+}

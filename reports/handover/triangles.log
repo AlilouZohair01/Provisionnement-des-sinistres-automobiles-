@@ -1,0 +1,54 @@
+[
+  {
+    "cutoff": 1994,
+    "split": "walk_forward_1",
+    "horizon": "next_calendar_year",
+    "entities": 146,
+    "observed_cells": 4088,
+    "candidate_cells": 1022,
+    "eligible_cells": 876,
+    "excluded_cells": 146,
+    "entities_with_eligible_cells": 146,
+    "eligible_cells_requiring_pooled_fallback": 189,
+    "reconciled_trajectories": 1022
+  },
+  {
+    "cutoff": 1995,
+    "split": "walk_forward_2",
+    "horizon": "next_calendar_year",
+    "entities": 146,
+    "observed_cells": 5256,
+    "candidate_cells": 1168,
+    "eligible_cells": 1022,
+    "excluded_cells": 146,
+    "entities_with_eligible_cells": 146,
+    "eligible_cells_requiring_pooled_fallback": 204,
+    "reconciled_trajectories": 1168
+  },
+  {
+    "cutoff": 1996,
+    "split": "walk_forward_3",
+    "horizon": "next_calendar_year",
+    "entities": 146,
+    "observed_cells": 6570,
+    "candidate_cells": 1314,
+    "eligible_cells": 1168,
+    "excluded_cells": 146,
+    "entities_with_eligible_cells": 146,
+    "eligible_cells_requiring_pooled_fallback": 215,
+    "reconciled_trajectories": 1314
+  },
+  {
+    "cutoff": 1997,
+    "split": "final_holdout",
+    "horizon": "through_age_10",
+    "entities": 146,
+    "observed_cells": 8030,
+    "candidate_cells": 6570,
+    "eligible_cells": 6570,
+    "excluded_cells": 0,
+    "entities_with_eligible_cells": 146,
+    "eligible_cells_requiring_pooled_fallback": 1355,
+    "reconciled_trajectories": 1460
+  }
+]

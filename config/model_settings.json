@@ -1,0 +1,19 @@
+{
+  "version": "step3-baseline-v1",
+  "status": "baseline_not_tuned_not_frozen_for_final_holdout",
+  "seed": 42,
+  "features": ["development_age", "accident_year_offset", "previous_cumulative_paid", "previous_incremental_paid"],
+  "year_origin": 1988,
+  "minimum_training_age": 2,
+  "premium_used": false,
+  "clip_negative_predictions": false,
+  "linear_regression": {"fit_intercept": true},
+  "gradient_boosting": {
+    "loss": "squared_error",
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "min_samples_leaf": 10,
+    "subsample": 1.0
+  }
+}

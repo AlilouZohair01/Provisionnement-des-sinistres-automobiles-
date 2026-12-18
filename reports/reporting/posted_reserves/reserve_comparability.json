@@ -1,0 +1,11 @@
+{
+  "entities": 146,
+  "matched_reserve_records": 146,
+  "match_percent": 100,
+  "verified_comparable_records": 0,
+  "verified_comparable_percent": 0,
+  "reasons": "Unit scale, expense coverage and accident-year/horizon alignment not verified for original PostedReserve97_B.",
+  "catalogue": "https://www.casact.org/publications-research/research/research-resources/loss-reserving-data-pulled-naic-schedule-p",
+  "original_dictionary": "https://casact.github.io/raw_package/reference/NAIC.html",
+  "qualification": "Current catalogue describes PostedReserve2007; do not silently apply all details to the historical 1997 field."
+}

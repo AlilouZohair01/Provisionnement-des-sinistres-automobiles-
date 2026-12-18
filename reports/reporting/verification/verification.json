@@ -1,0 +1,64 @@
+{
+  "frozen_results_unchanged": true,
+  "freeze_sha256": "12b371c7aa9a429134e219c16cd73e708dfd97469554bdb60f6cdf365ef3f9bf",
+  "source_scored_sha256": "df9fbb20f67b50207569955925436c31fd11694e1252bb65f5d5990e07153c6b",
+  "shap_version": "0.54.1",
+  "explainer": "TreeExplainer, tree_path_dependent, raw model output",
+  "shap_cells": 6570,
+  "expected_value_per_cell": 8608.74824961948,
+  "max_additivity_residual_source_units": 1.862645149230957e-09,
+  "portfolio_additivity_residual": 3.725290298461914e-09,
+  "all_cell_predictions_match_saved_model": true,
+  "insurer_extract_reconciliation": "pass",
+  "reserve_coverage": {
+    "entities": 146,
+    "matched_reserve_records": 146,
+    "match_percent": 100,
+    "verified_comparable_records": 0,
+    "verified_comparable_percent": 0,
+    "reasons": "Unit scale, expense coverage and accident-year/horizon alignment not verified for original PostedReserve97_B.",
+    "catalogue": "https://www.casact.org/publications-research/research/research-resources/loss-reserving-data-pulled-naic-schedule-p",
+    "original_dictionary": "https://casact.github.io/raw_package/reference/NAIC.html",
+    "qualification": "Current catalogue describes PostedReserve2007; do not silently apply all details to the historical 1997 field."
+  },
+  "selected_cases": [
+    {
+      "GRCODE": "1767",
+      "Insurer": "State Farm Mut Grp",
+      "AccidentYear": 1997,
+      "DevelopmentLag": 2,
+      "InputOrigin": "observed",
+      "Baseline": 8608.74824961948,
+      "Prediction": 3116630.7281578365,
+      "SHAPSum": 3108021.9799082177
+    },
+    {
+      "GRCODE": "4839",
+      "Insurer": "FL Farm Bureau Grp",
+      "AccidentYear": 1997,
+      "DevelopmentLag": 2,
+      "InputOrigin": "observed",
+      "Baseline": 8608.74824961948,
+      "Prediction": 130833.16195598984,
+      "SHAPSum": 122224.41370637032
+    },
+    {
+      "GRCODE": "7080",
+      "Insurer": "New Jersey Manufacturers Grp",
+      "AccidentYear": 1997,
+      "DevelopmentLag": 2,
+      "InputOrigin": "observed",
+      "Baseline": 8608.74824961948,
+      "Prediction": 26975.9743919118,
+      "SHAPSum": 18367.226142292333
+    }
+  ],
+  "exports": {
+    "Insurers.csv": "160329b7f88e4e6e1462209d1e945979781e757fd37eca79e6b71189038aa43f",
+    "Reserves.csv": "8ba03579675277a1ef9cefda9566821fff93bd8a82b6b226c306741a3cd1a7bb",
+    "Results.csv": "e9ceb5537feb7bbb75105728d20e28d1008bb52334f63e7e99970f522ae6c186",
+    "Shap.csv": "f3bd0c7f98ddb46f74419185885b0c6eb998a4bc22987366bc30c008c498aefe",
+    "shap_cells.csv": "62bf590b5668e9dd350c8516bc4a4a539b84d2e75e40be67077bdff6c30459c6",
+    "Timeline.csv": "6ef26c095c369bbada3db80ec9c032a56149230ec59ebb4231bcc0f6d07246b1"
+  }
+}

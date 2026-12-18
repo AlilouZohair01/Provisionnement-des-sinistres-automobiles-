@@ -1,0 +1,450 @@
+{
+  "name": "Claims",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Results",
+        "columns": [
+          {
+            "name": "GRCODE",
+            "dataType": "string",
+            "sourceColumn": "GRCODE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Insurer",
+            "dataType": "string",
+            "sourceColumn": "Insurer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Model",
+            "dataType": "string",
+            "sourceColumn": "Model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Actual",
+            "dataType": "double",
+            "sourceColumn": "Actual",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Predicted",
+            "dataType": "double",
+            "sourceColumn": "Predicted",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SignedError",
+            "dataType": "double",
+            "sourceColumn": "SignedError",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AbsoluteError",
+            "dataType": "double",
+            "sourceColumn": "AbsoluteError",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cells",
+            "dataType": "int64",
+            "sourceColumn": "Cells",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Valuation",
+            "dataType": "string",
+            "sourceColumn": "Valuation",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Results",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                " Source = Csv.Document(File.Contents(DataFolder & \"/Results.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                " Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                " Typed = Table.TransformColumnTypes(Headers, {{\"GRCODE\", type text}, {\"Insurer\", type text}, {\"Model\", type text}, {\"Actual\", type number}, {\"Predicted\", type number}, {\"SignedError\", type number}, {\"AbsoluteError\", type number}, {\"Cells\", Int64.Type}, {\"Valuation\", type text}}, \"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Active model",
+            "expression": "SELECTEDVALUE(Results[Model], \"Gradient boosting\")",
+            "formatString": ""
+          },
+          {
+            "name": "Forecast USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Gradient boosting\") RETURN CALCULATE(SUM(Results[Predicted]), Results[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Actual USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Gradient boosting\") RETURN CALCULATE(SUM(Results[Actual]), Results[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Signed error USDm",
+            "expression": "[Forecast USDm] - [Actual USDm]",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Portfolio error",
+            "expression": "IF([Actual USDm] > 0, DIVIDE(ABS([Signed error USDm]), [Actual USDm]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Insurer error",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Gradient boosting\") RETURN IF([Actual USDm] > 0, DIVIDE(CALCULATE(SUM(Results[AbsoluteError]), Results[Model] = m) / 1000, [Actual USDm]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Annual forecast USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Gradient boosting\") RETURN CALCULATE(SUM(Timeline[Predicted]), Timeline[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Annual actual USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Gradient boosting\") RETURN CALCULATE(SUM(Timeline[Actual]), Timeline[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Review Active model",
+            "expression": "SELECTEDVALUE(Results[Model], \"Chain-Ladder\")",
+            "formatString": ""
+          },
+          {
+            "name": "Review Forecast USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Chain-Ladder\") RETURN CALCULATE(SUM(Results[Predicted]), Results[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Review Actual USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Chain-Ladder\") RETURN CALCULATE(SUM(Results[Actual]), Results[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Review Signed error USDm",
+            "expression": "[Review Forecast USDm] - [Review Actual USDm]",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Review Portfolio error",
+            "expression": "IF([Review Actual USDm] > 0, DIVIDE(ABS([Review Signed error USDm]), [Review Actual USDm]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Review Insurer error",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Chain-Ladder\") RETURN IF([Review Actual USDm] > 0, DIVIDE(CALCULATE(SUM(Results[AbsoluteError]), Results[Model] = m) / 1000, [Review Actual USDm]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Review Annual forecast USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Chain-Ladder\") RETURN CALCULATE(SUM(Timeline[Predicted]), Timeline[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Review Annual actual USDm",
+            "expression": "VAR m = SELECTEDVALUE(Results[Model], \"Chain-Ladder\") RETURN CALCULATE(SUM(Timeline[Actual]), Timeline[Model] = m) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "SHAP contribution USDm",
+            "expression": "SUM(Shap[Contribution]) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "SHAP mean absolute USDm",
+            "expression": "DIVIDE(SUMX(Shap, Shap[MeanAbsoluteContribution] * Shap[Cells]), SUM(Shap[Cells])) / 1000",
+            "formatString": "#,0.00;(#,0.00);0.00"
+          },
+          {
+            "name": "Posted reserve - original units",
+            "expression": "SUM(Reserves[PostedReserveSourceUnits])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Matched insurers",
+            "expression": "COUNTROWS(Reserves)",
+            "formatString": "0"
+          },
+          {
+            "name": "Verified comparable insurers",
+            "expression": "0",
+            "formatString": "0"
+          }
+        ]
+      },
+      {
+        "name": "Timeline",
+        "columns": [
+          {
+            "name": "GRCODE",
+            "dataType": "string",
+            "sourceColumn": "GRCODE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Insurer",
+            "dataType": "string",
+            "sourceColumn": "Insurer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Model",
+            "dataType": "string",
+            "sourceColumn": "Model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Actual",
+            "dataType": "int64",
+            "sourceColumn": "Actual",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Predicted",
+            "dataType": "double",
+            "sourceColumn": "Predicted",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Timeline",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                " Source = Csv.Document(File.Contents(DataFolder & \"/Timeline.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                " Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                " Typed = Table.TransformColumnTypes(Headers, {{\"GRCODE\", type text}, {\"Insurer\", type text}, {\"Model\", type text}, {\"Year\", Int64.Type}, {\"Actual\", Int64.Type}, {\"Predicted\", type number}}, \"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Insurers",
+        "columns": [
+          {
+            "name": "GRCODE",
+            "dataType": "string",
+            "sourceColumn": "GRCODE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Insurer",
+            "dataType": "string",
+            "sourceColumn": "Insurer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "InsurerLabel",
+            "dataType": "string",
+            "sourceColumn": "InsurerLabel",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Insurers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                " Source = Csv.Document(File.Contents(DataFolder & \"/Insurers.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                " Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                " Typed = Table.TransformColumnTypes(Headers, {{\"GRCODE\", type text}, {\"Insurer\", type text}, {\"InsurerLabel\", type text}}, \"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Reserves",
+        "columns": [
+          {
+            "name": "GRCODE",
+            "dataType": "string",
+            "sourceColumn": "GRCODE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Insurer",
+            "dataType": "string",
+            "sourceColumn": "Insurer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PostedReserveSourceUnits",
+            "dataType": "int64",
+            "sourceColumn": "PostedReserveSourceUnits",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MatchStatus",
+            "dataType": "string",
+            "sourceColumn": "MatchStatus",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Comparable",
+            "dataType": "boolean",
+            "sourceColumn": "Comparable",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reason",
+            "dataType": "string",
+            "sourceColumn": "Reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Valuation",
+            "dataType": "string",
+            "sourceColumn": "Valuation",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Reserves",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                " Source = Csv.Document(File.Contents(DataFolder & \"/Reserves.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                " Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                " Typed = Table.TransformColumnTypes(Headers, {{\"GRCODE\", type text}, {\"Insurer\", type text}, {\"PostedReserveSourceUnits\", Int64.Type}, {\"MatchStatus\", type text}, {\"Comparable\", type logical}, {\"Reason\", type text}, {\"Valuation\", type text}}, \"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shap",
+        "columns": [
+          {
+            "name": "GRCODE",
+            "dataType": "string",
+            "sourceColumn": "GRCODE",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Feature",
+            "dataType": "string",
+            "sourceColumn": "Feature",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Contribution",
+            "dataType": "double",
+            "sourceColumn": "Contribution",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MeanAbsoluteContribution",
+            "dataType": "double",
+            "sourceColumn": "MeanAbsoluteContribution",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ExpectedTotal",
+            "dataType": "double",
+            "sourceColumn": "ExpectedTotal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cells",
+            "dataType": "int64",
+            "sourceColumn": "Cells",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Shap",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                " Source = Csv.Document(File.Contents(DataFolder & \"/Shap.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                " Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                " Typed = Table.TransformColumnTypes(Headers, {{\"GRCODE\", type text}, {\"Feature\", type text}, {\"Contribution\", type number}, {\"MeanAbsoluteContribution\", type number}, {\"ExpectedTotal\", type number}, {\"Cells\", Int64.Type}}, \"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Insurer_Results",
+        "fromTable": "Results",
+        "fromColumn": "GRCODE",
+        "toTable": "Insurers",
+        "toColumn": "GRCODE",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "Insurer_Timeline",
+        "fromTable": "Timeline",
+        "fromColumn": "GRCODE",
+        "toTable": "Insurers",
+        "toColumn": "GRCODE",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "Insurer_Reserves",
+        "fromTable": "Reserves",
+        "fromColumn": "GRCODE",
+        "toTable": "Insurers",
+        "toColumn": "GRCODE",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "Insurer_Shap",
+        "fromTable": "Shap",
+        "fromColumn": "GRCODE",
+        "toTable": "Insurers",
+        "toColumn": "GRCODE",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": "\"C:/Users/Zohair/Desktop/quant project/Provisionnement des sinistres automobiles/data/processed/reporting\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ]
+  }
+}

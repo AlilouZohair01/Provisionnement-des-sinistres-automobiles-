@@ -1,0 +1,51 @@
+{
+  "pbix": "../dashboard/Auto_Claims_Dashboard.pbix",
+  "pbix_sha256": "df8488b80c7d39b7e55c528f09e68be76e9ff2db2efb3e8c138a6c27809bf9b8",
+  "pbix_bytes": 160874,
+  "embedded_data_model": true,
+  "zip_integrity": "pass",
+  "pages": [
+    "portfolio",
+    "insurer",
+    "explanations"
+  ],
+  "opening_page": "portfolio",
+  "csv_fingerprints_unchanged": true,
+  "frozen_evaluation_unchanged": true,
+  "automated_tests": {
+    "full_suite_passed": 33,
+    "reporting_tests_after_final_layout_passed": 4
+  },
+  "native_powerbi_observations": {
+    "refresh": "completed successfully from five local CSV imports",
+    "portfolio_default": {
+      "model": "Gradient boosting",
+      "forecast_USDm": 17010.36,
+      "actual_USDm": 15618.03,
+      "portfolio_error_percent": 8.91,
+      "insurer_error_percent": 13.1
+    },
+    "insurer_review": {
+      "model": "Chain-Ladder",
+      "forecast_USDm": 17348.77,
+      "actual_USDm": 15618.03,
+      "portfolio_error_percent": 11.08,
+      "insurer_error_percent": 11.67
+    },
+    "insurer_filter_check": {
+      "insurer": "10007 | Nevada General Ins Co",
+      "model": "Chain-Ladder",
+      "forecast_USDm": 4.99,
+      "actual_USDm": 4.81,
+      "error_percent": 3.69
+    },
+    "model_switch_check": "Insurer page changed from Chain-Ladder to Gradient boosting and back; corresponding totals and errors updated.",
+    "explanations_page": "Global contributions and original posted reserves displayed; comparability marked False."
+  },
+  "limitations": [
+    "Historical 1997 valuation, development horizon limited to age 10.",
+    "Posted reserve basis not verified comparable; no reserve adequacy score.",
+    "Native checks are observed UI checks, not automated DAX tests."
+  ],
+  "pbix_path_base": "directory containing this verification file"
+}

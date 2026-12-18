@@ -1,0 +1,96 @@
+{
+  "selected_candidates": {
+    "chain_ladder": "chain_ladder_fixed_step2_rules",
+    "linear_regression": "linear_intercept",
+    "gradient_boosting": "boosting_200_depth2_leaf5"
+  },
+  "selected_settings": {
+    "version": "step3-baseline-v1",
+    "status": "baseline_not_tuned_not_frozen_for_final_holdout",
+    "seed": 42,
+    "features": [
+      "development_age",
+      "accident_year_offset",
+      "previous_cumulative_paid",
+      "previous_incremental_paid"
+    ],
+    "year_origin": 1988,
+    "minimum_training_age": 2,
+    "premium_used": false,
+    "clip_negative_predictions": false,
+    "linear_regression": {
+      "fit_intercept": true
+    },
+    "gradient_boosting": {
+      "loss": "squared_error",
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "min_samples_leaf": 5,
+      "subsample": 1.0
+    }
+  },
+  "plan": {
+    "version": "step4-v1",
+    "selection_metric": "mean_of_three_fold_aggregate_insurer_error_percent",
+    "selection_tiebreak": "mean_portfolio_error_percent_then_candidate_order",
+    "selection_rationale": "Equal weighting of the three validation years; absolute insurer errors prevent aggregate cancellation from driving parameter selection. Portfolio and insurer recommendations are reported separately after evaluation.",
+    "linear_candidates": [
+      {
+        "id": "linear_intercept",
+        "fit_intercept": true
+      },
+      {
+        "id": "linear_no_intercept",
+        "fit_intercept": false
+      }
+    ],
+    "boosting_candidates": [
+      {
+        "id": "boosting_baseline",
+        "n_estimators": 100,
+        "max_depth": 2,
+        "min_samples_leaf": 10
+      },
+      {
+        "id": "boosting_200_depth2_leaf5",
+        "n_estimators": 200,
+        "max_depth": 2,
+        "min_samples_leaf": 5
+      },
+      {
+        "id": "boosting_200_depth2_leaf20",
+        "n_estimators": 200,
+        "max_depth": 2,
+        "min_samples_leaf": 20
+      },
+      {
+        "id": "boosting_200_depth3_leaf10",
+        "n_estimators": 200,
+        "max_depth": 3,
+        "min_samples_leaf": 10
+      }
+    ],
+    "chain_ladder_candidate": "chain_ladder_fixed_step2_rules",
+    "unchanged_policies": [
+      "same_eligible_cells_for_all_models",
+      "preserve_signed_predictions",
+      "no_premium_feature",
+      "no_final_holdout_tuning"
+    ],
+    "final_recommendation": "Lowest unrounded portfolio error for portfolio use; lowest unrounded aggregate insurer error for insurer review. Ties use the other metric then chain_ladder, linear_regression, gradient_boosting. Retrospective recommendations, not a second independent test of a post-holdout choice."
+  },
+  "plan_sha256": "62cf9e29a37941d4c64bf02e0b2af954363fead957c5fc0a85721e48e4780207",
+  "rules_sha256": "bc5327d614311bb0abd3278fbfe68b75efd451463e562f7146cee83fa3374bec",
+  "base_settings_sha256": "649b47d51a1656325ce30063278e1669fbd5d86340cde059c9a6c79b9ef7e8c8",
+  "source_sha256": "d8d06ffbeaba7e6ce896a70417ef58fbc9840b71caffcbe488fb58fa59536ec9",
+  "code_sha256": {
+    "models.py": "fb6cdd40ecb42c520bd4cf17f307b4d738d5c41bec1f430c40aba63365667f81",
+    "triangles.py": "e623c466904c69714a1bdeb574d075adad7bcdb2e2ef971fffb49e6e065dd907",
+    "evaluation.py": "1c30c1c62077e573638e54e3bdd0c4154d43b38f15e87ebc5e30c6c5834c1ff2",
+    "run_evaluation.py": "8102204d6a33e3ac29b60da2d4e83327d4919f42e45cbf3c6c72fa31e858f518"
+  },
+  "validation_metrics_sha256": "b9b27cc23a4c996b7dceee2fa2d6c3bb111e3027a3350f022757cb617fa8e245",
+  "completed_at_utc": "2026-12-12T16:46:06.577414+00:00",
+  "final_outcomes_read": false
+}

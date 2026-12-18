@@ -1,0 +1,8 @@
+model,candidate,mean_aggregate_insurer_error_percent,mean_portfolio_error_percent,simplicity_order
+linear_regression,linear_intercept,6.784286642731886,5.263201212789144,1
+gradient_boosting,boosting_200_depth2_leaf5,10.83675225645112,5.638633817403985,4
+chain_ladder,chain_ladder_fixed_step2_rules,15.543509146062663,14.342214528680538,0
+gradient_boosting,boosting_200_depth3_leaf10,28.96682589649895,9.476138769768461,6
+gradient_boosting,boosting_baseline,32.89899838426988,8.85737732480866,3
+gradient_boosting,boosting_200_depth2_leaf20,36.6861002659525,9.801447144663749,5
+linear_regression,linear_no_intercept,139.01605908045914,139.01605908045914,2

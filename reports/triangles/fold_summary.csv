@@ -1,0 +1,5 @@
+cutoff,split,horizon,entities,observed_cells,candidate_cells,eligible_cells,excluded_cells,entities_with_eligible_cells,eligible_cells_requiring_pooled_fallback,reconciled_trajectories
+1994,walk_forward_1,next_calendar_year,146,4088,1022,876,146,146,189,1022
+1995,walk_forward_2,next_calendar_year,146,5256,1168,1022,146,146,204,1168
+1996,walk_forward_3,next_calendar_year,146,6570,1314,1168,146,146,215,1314
+1997,final_holdout,through_age_10,146,8030,6570,6570,0,146,1355,1460

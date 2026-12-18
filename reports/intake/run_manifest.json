@@ -1,0 +1,11 @@
+{
+  "completed_at_utc": "2026-12-14T09:31:56.391820+00:00",
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "duckdb": "2.0.1",
+  "source_sha256": "d8d06ffbeaba7e6ce896a70417ef58fbc9840b71caffcbe488fb58fa59536ec9",
+  "script_sha256": "87fac8a34b78fece27b531b060bb5777544e002b2cf33ac251627253dbec6dcb",
+  "cutoff": "1997-12-31",
+  "models_run": [],
+  "elapsed_seconds": 1.3149
+}

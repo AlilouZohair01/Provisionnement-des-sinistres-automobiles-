@@ -1,0 +1,10 @@
+cutoff,split,model,training_cells,regression_training_rows,forecast_cells,eligible_cells,coverage_percent,negative_forecasts,pooled_fallback_cells
+1994,walk_forward_1,chain_ladder,4088,,876,876,100.0,15,189
+1994,walk_forward_1,linear_regression,4088,3066,876,876,100.0,221,0
+1994,walk_forward_1,gradient_boosting,4088,3066,876,876,100.0,1,0
+1995,walk_forward_2,chain_ladder,5256,,1022,1022,100.0,22,204
+1995,walk_forward_2,linear_regression,5256,4088,1022,1022,100.0,403,0
+1995,walk_forward_2,gradient_boosting,5256,4088,1022,1022,100.0,1,0
+1996,walk_forward_3,chain_ladder,6570,,1168,1168,100.0,34,215
+1996,walk_forward_3,linear_regression,6570,5256,1168,1168,100.0,587,0
+1996,walk_forward_3,gradient_boosting,6570,5256,1168,1168,100.0,0,0

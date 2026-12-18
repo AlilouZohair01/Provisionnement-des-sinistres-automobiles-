@@ -1,0 +1,67 @@
+{
+  "rules_status": "proposed_for_owner_review_not_final_scoring_freeze",
+  "source_sha256": "d8d06ffbeaba7e6ce896a70417ef58fbc9840b71caffcbe488fb58fa59536ec9",
+  "rules_sha256": "bc5327d614311bb0abd3278fbfe68b75efd451463e562f7146cee83fa3374bec",
+  "script_sha256": "e623c466904c69714a1bdeb574d075adad7bcdb2e2ef971fffb49e6e065dd907",
+  "completed_at_utc": "2026-12-14T09:31:58.769612+00:00",
+  "duckdb": "2.0.1",
+  "folds": [
+    {
+      "cutoff": 1994,
+      "split": "walk_forward_1",
+      "horizon": "next_calendar_year",
+      "entities": 146,
+      "observed_cells": 4088,
+      "candidate_cells": 1022,
+      "eligible_cells": 876,
+      "excluded_cells": 146,
+      "entities_with_eligible_cells": 146,
+      "eligible_cells_requiring_pooled_fallback": 189,
+      "reconciled_trajectories": 1022
+    },
+    {
+      "cutoff": 1995,
+      "split": "walk_forward_2",
+      "horizon": "next_calendar_year",
+      "entities": 146,
+      "observed_cells": 5256,
+      "candidate_cells": 1168,
+      "eligible_cells": 1022,
+      "excluded_cells": 146,
+      "entities_with_eligible_cells": 146,
+      "eligible_cells_requiring_pooled_fallback": 204,
+      "reconciled_trajectories": 1168
+    },
+    {
+      "cutoff": 1996,
+      "split": "walk_forward_3",
+      "horizon": "next_calendar_year",
+      "entities": 146,
+      "observed_cells": 6570,
+      "candidate_cells": 1314,
+      "eligible_cells": 1168,
+      "excluded_cells": 146,
+      "entities_with_eligible_cells": 146,
+      "eligible_cells_requiring_pooled_fallback": 215,
+      "reconciled_trajectories": 1314
+    },
+    {
+      "cutoff": 1997,
+      "split": "final_holdout",
+      "horizon": "through_age_10",
+      "entities": 146,
+      "observed_cells": 8030,
+      "candidate_cells": 6570,
+      "eligible_cells": 6570,
+      "excluded_cells": 0,
+      "entities_with_eligible_cells": 146,
+      "eligible_cells_requiring_pooled_fallback": 1355,
+      "reconciled_trajectories": 1460
+    }
+  ],
+  "reconciliation_failures": 0,
+  "independent_sql_comparison": "pass",
+  "future_outcome_values_exported": false,
+  "models_fitted": false,
+  "scoring_view_note": "Logical separation only, not an access-control boundary. No actual holdout totals computed."
+}

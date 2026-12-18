@@ -1,0 +1,75 @@
+{
+  "status": "completed_frozen_final_evaluation",
+  "completed_at_utc": "2026-12-14T09:32:11.033959+00:00",
+  "freeze_sha256": "12b371c7aa9a429134e219c16cd73e708dfd97469554bdb60f6cdf365ef3f9bf",
+  "frozen_at_utc": "2026-12-12T16:46:21.592756+00:00",
+  "forecasts_persisted_before_outcomes_at_utc": "2026-12-14T09:32:08.677456+00:00",
+  "prediction_sha256": "4614eb5d5f3dc14a6145c95d98419abda53e3276c77107f2d717d4c2377328c9",
+  "scored_cells_sha256": "df9fbb20f67b50207569955925436c31fd11694e1252bb65f5d5990e07153c6b",
+  "actual_outstanding_reconciliation": "pass",
+  "predicted_outstanding_reconciliation": "pass",
+  "independent_sql_metrics": "pass",
+  "eligible_cells_per_model": 6570,
+  "scored_rows": 19710,
+  "reconciled_model_trajectories": 3942,
+  "recommendations": {
+    "portfolio_use": "gradient_boosting",
+    "insurer_review": "chain_ladder"
+  },
+  "frozen_rerun_predictions_identical": true,
+  "negative_final_predictions": {
+    "chain_ladder": 332,
+    "linear_regression": 5544,
+    "gradient_boosting": 53
+  },
+  "final_metrics": [
+    {
+      "model": "chain_ladder",
+      "candidate": "chain_ladder_fixed_step2_rules",
+      "cutoff": 1997,
+      "split": "final_holdout",
+      "insurers": 146,
+      "eligible_cells": 6570,
+      "actual_payments": 15618034.0,
+      "predicted_payments": 17348773.601317946,
+      "signed_error": 1730739.6013179463,
+      "sum_absolute_insurer_errors": 1822842.2646866147,
+      "portfolio_error_percent": 11.08167392463063,
+      "signed_bias_percent": 11.08167392463063,
+      "aggregate_insurer_error_percent": 11.671393881500162,
+      "cancellation_amount": 92102.6633686684
+    },
+    {
+      "model": "gradient_boosting",
+      "candidate": "boosting_200_depth2_leaf5",
+      "cutoff": 1997,
+      "split": "final_holdout",
+      "insurers": 146,
+      "eligible_cells": 6570,
+      "actual_payments": 15618034.0,
+      "predicted_payments": 17010355.463494726,
+      "signed_error": 1392321.4634947262,
+      "sum_absolute_insurer_errors": 2045875.8586825721,
+      "portfolio_error_percent": 8.914831812344154,
+      "signed_bias_percent": 8.914831812344154,
+      "aggregate_insurer_error_percent": 13.099445542778126,
+      "cancellation_amount": 653554.3951878459
+    },
+    {
+      "model": "linear_regression",
+      "candidate": "linear_intercept",
+      "cutoff": 1997,
+      "split": "final_holdout",
+      "insurers": 146,
+      "eligible_cells": 6570,
+      "actual_payments": 15618034.0,
+      "predicted_payments": -9181612.710110752,
+      "signed_error": -24799646.71011075,
+      "sum_absolute_insurer_errors": 24799646.71011075,
+      "portfolio_error_percent": 158.78853068261185,
+      "signed_bias_percent": -158.78853068261185,
+      "aggregate_insurer_error_percent": 158.78853068261185,
+      "cancellation_amount": 0
+    }
+  ]
+}

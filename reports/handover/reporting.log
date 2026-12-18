@@ -1,0 +1,93 @@
+{
+  "reserve_coverage": {
+    "entities": 146,
+    "matched_reserve_records": 146,
+    "match_percent": 100,
+    "verified_comparable_records": 0,
+    "verified_comparable_percent": 0,
+    "reasons": "Unit scale, expense coverage and accident-year/horizon alignment not verified for original PostedReserve97_B.",
+    "catalogue": "https://www.casact.org/publications-research/research/research-resources/loss-reserving-data-pulled-naic-schedule-p",
+    "original_dictionary": "https://casact.github.io/raw_package/reference/NAIC.html",
+    "qualification": "Current catalogue describes PostedReserve2007; do not silently apply all details to the historical 1997 field."
+  },
+  "shap_summary": [
+    {
+      "Feature": "Previous annual paid",
+      "MeanAbsoluteContribution": 10090.9620108318,
+      "SignedTotalContribution": -36933832.43587209
+    },
+    {
+      "Feature": "Development age",
+      "MeanAbsoluteContribution": 850.4063030119075,
+      "SignedTotalContribution": -4817568.1322040055
+    },
+    {
+      "Feature": "Previous cumulative paid",
+      "MeanAbsoluteContribution": 482.43192901834897,
+      "SignedTotalContribution": 2089430.48889057
+    },
+    {
+      "Feature": "Accident year",
+      "MeanAbsoluteContribution": 22.88980473818188,
+      "SignedTotalContribution": 112849.54268311182
+    }
+  ],
+  "largest_insurer_errors": [
+    {
+      "GRCODE": "1767",
+      "GRNAME": "State Farm Mut Grp",
+      "CL_Predicted": 12586821.363382606,
+      "GB_Predicted": 11864084.957141196,
+      "CL_AbsoluteError": 1025494.3633826058,
+      "GB_AbsoluteError": 302757.95714119636,
+      "GB_minus_CL": -722736.4062414095,
+      "AbsoluteModelDifference": 722736.4062414095,
+      "actual_payments": 11561327.0
+    },
+    {
+      "GRCODE": "388",
+      "GRNAME": "Federal Ins Co Grp",
+      "CL_Predicted": 367607.30898960144,
+      "GB_Predicted": 219501.02229220688,
+      "CL_AbsoluteError": 229965.30898960144,
+      "GB_AbsoluteError": 81859.02229220688,
+      "GB_minus_CL": -148106.28669739456,
+      "AbsoluteModelDifference": 148106.28669739456,
+      "actual_payments": 137642.0
+    },
+    {
+      "GRCODE": "2003",
+      "GRNAME": "United Services Automobile Asn Grp",
+      "CL_Predicted": 1964890.1330834515,
+      "GB_Predicted": 1755564.9604046384,
+      "CL_AbsoluteError": 219055.13308345154,
+      "GB_AbsoluteError": 9729.960404638434,
+      "GB_minus_CL": -209325.1726788131,
+      "AbsoluteModelDifference": 209325.1726788131,
+      "actual_payments": 1745835.0
+    },
+    {
+      "GRCODE": "3240",
+      "GRNAME": "NC Farm Bureau Ins Grp",
+      "CL_Predicted": 178201.4874217381,
+      "GB_Predicted": 177740.55549232144,
+      "CL_AbsoluteError": 42310.4874217381,
+      "GB_AbsoluteError": 41849.55549232144,
+      "GB_minus_CL": -460.9319294166635,
+      "AbsoluteModelDifference": 460.9319294166635,
+      "actual_payments": 135891.0
+    },
+    {
+      "GRCODE": "671",
+      "GRNAME": "Farm Bureau Of MI Grp",
+      "CL_Predicted": 68765.81732294953,
+      "GB_Predicted": 56237.16260038016,
+      "CL_AbsoluteError": 18808.81732294953,
+      "GB_AbsoluteError": 6280.1626003801575,
+      "GB_minus_CL": -12528.654722569372,
+      "AbsoluteModelDifference": 12528.654722569372,
+      "actual_payments": 49957.0
+    }
+  ],
+  "shap_max_residual": 1.862645149230957e-09
+}

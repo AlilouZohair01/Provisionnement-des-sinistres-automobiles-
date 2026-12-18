@@ -1,0 +1,9 @@
+{
+  "deterministic_rerun": "pass",
+  "output_sha256": {
+    "validation_forecasts.csv": "64e754153aad1e96597f06a1511cdec1513198c3a536cee9abe9f545b7b1fded",
+    "chain_ladder_factors.csv": "83176c6f57f7deb269c681d11ad2fc0f602d7dcb4b87a36dde7c3b7f56d34971"
+  },
+  "script_sha256": "fb6cdd40ecb42c520bd4cf17f307b4d738d5c41bec1f430c40aba63365667f81",
+  "settings_sha256": "649b47d51a1656325ce30063278e1669fbd5d86340cde059c9a6c79b9ef7e8c8"
+}

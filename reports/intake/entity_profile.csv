@@ -1,0 +1,147 @@
+GRCODE,GRNAME,Single,source_rows,observed_rows_1997,holdout_cells,all_observed_paid_zero,model_eligibility,excluded_at_intake
+43,IDS Property Cas Ins Co,0,100,55,45,False,pending_fold_specific_rules,False
+266,Public Underwriters Grp,0,100,55,45,False,pending_fold_specific_rules,False
+353,Celina Mut Grp,0,100,55,45,False,pending_fold_specific_rules,False
+388,Federal Ins Co Grp,0,100,55,45,False,pending_fold_specific_rules,False
+460,Buckeye Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+620,Employers Mut Co Of Des Moines,0,100,55,45,False,pending_fold_specific_rules,False
+671,Farm Bureau Of MI Grp,0,100,55,45,False,pending_fold_specific_rules,False
+692,Wawanesa Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+715,West Bend Mut Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+965,Secura Ins Co,0,100,55,45,False,pending_fold_specific_rules,False
+1066,Island Ins Cos Grp,0,100,55,45,False,pending_fold_specific_rules,False
+1090,Kentucky Farm Bureau Mut Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+1252,Penn Miller Grp,0,100,55,45,False,pending_fold_specific_rules,False
+1279,American Modern Ins Grp Inc,0,100,55,45,False,pending_fold_specific_rules,False
+1538,Farmers Automobile Grp,0,100,55,45,False,pending_fold_specific_rules,False
+1716,Germania Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+1767,State Farm Mut Grp,0,100,55,45,False,pending_fold_specific_rules,False
+2003,United Services Automobile Asn Grp,0,100,55,45,False,pending_fold_specific_rules,False
+2143,Farmers Alliance Mut & Affiliates,0,100,55,45,False,pending_fold_specific_rules,False
+2208,Oklahoma Farm Grp,0,100,55,45,False,pending_fold_specific_rules,False
+2259,Occidental Fire & Cas Co Grp,0,100,55,45,False,pending_fold_specific_rules,False
+3131,Aegis Grp,0,100,55,45,False,pending_fold_specific_rules,False
+3240,NC Farm Bureau Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+3492,Florists Mut Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+4839,FL Farm Bureau Grp,0,100,55,45,False,pending_fold_specific_rules,False
+5185,Grinnell Mut Grp,0,100,55,45,False,pending_fold_specific_rules,False
+5320,Cameron Mut Grp,0,100,55,45,False,pending_fold_specific_rules,False
+5690,Farmers Mtl Hail Ins Co Of Ia Grp,0,100,55,45,False,pending_fold_specific_rules,False
+6807,Amerisafe Grp,0,100,55,45,False,pending_fold_specific_rules,False
+6947,Tenn Farmers Mut,0,100,55,45,False,pending_fold_specific_rules,False
+7080,New Jersey Manufacturers Grp,0,100,55,45,False,pending_fold_specific_rules,False
+7480,Star Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+7676,Pennsylvania Mfg Asn Ins Co,0,100,55,45,False,pending_fold_specific_rules,False
+8427,Farm Bureau Grp,0,100,55,45,False,pending_fold_specific_rules,False
+8559,Millers Mut Ins Assoc,0,100,55,45,False,pending_fold_specific_rules,False
+8672,Protective Ins Grp,0,100,55,45,False,pending_fold_specific_rules,False
+9466,Lumber Ins Cos,0,100,55,45,False,pending_fold_specific_rules,False
+10007,Nevada General Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+10019,Overseas Partners Us Reins Co,1,100,55,45,False,pending_fold_specific_rules,False
+10022,Agway Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+10049,All Nation Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+10204,Consumers Ins Usa Inc,1,100,55,45,False,pending_fold_specific_rules,False
+10308,Antilles Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+10336,Usauto Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+10783,Cornerstone Natl Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+10790,American Vehicle Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+11037,Eveready Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+11126,Yasuda Fire & Marine Ins Co Of Amer,1,100,55,45,False,pending_fold_specific_rules,False
+11150,First Amer Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+11231,Generali Us Branch,1,100,55,45,False,pending_fold_specific_rules,False
+11460,Homestead Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+11819,Manhattan Re Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+12360,Ocean Harbor Cas Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13285,Allegheny Cas Co,1,100,55,45,False,pending_fold_specific_rules,False
+13420,Badger Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13439,Partners Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13501,Brethren Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13528,Brotherhood Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13587,Chicago Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13595,Spartan Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13641,Colorado Farm Bureau Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13781,US Lloyds Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+13889,Farmers Mut Ins Co Of NE,1,100,55,45,False,pending_fold_specific_rules,False
+13943,Fitchburg Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+14044,Goodville Mut Cas Co,1,100,55,45,False,pending_fold_specific_rules,False
+14176,Hastings Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+14257,IMT Ins Co Mut,1,100,55,45,False,pending_fold_specific_rules,False
+14281,Inland Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+14311,Interboro Mut Ind Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+14370,Lebanon Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+14443,Madison Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+14550,Wea Prop & Cas Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+14885,Northwest Gf Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+15024,Preferred Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+15172,Southern Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+15199,Standard Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+15210,Sterling Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+15393,Wisconsin American Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+15407,Wolverine Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+15660,Motor Club Ins Assoc,1,100,55,45,False,pending_fold_specific_rules,False
+15997,Maine Mut Fire Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+16373,Battle Creek Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+16799,Wayne Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+17299,Mennonite Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+17884,German Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+18163,Cooperativa D Seguros Multiples PR,1,100,55,45,False,pending_fold_specific_rules,False
+18309,Pioneer State Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+18380,Pacific Ind Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+18538,Bancinsure Inc,1,100,55,45,True,pending_fold_specific_rules,False
+18686,Co-Operative Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+18791,Virginia Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+19020,Bell United Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+19119,National Unity Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+19780,Springfield Fire & Cas Co,1,100,55,45,False,pending_fold_specific_rules,False
+20430,Harbor Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+20800,Southland Lloyds Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+21172,Vanliner Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+22390,Wellington Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+23574,Midwest Family Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+23663,National American Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+23876,Mapfre Reins Corp,1,100,55,45,False,pending_fold_specific_rules,False
+25275,State-Wide Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+25755,Peachtree Cas Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+26077,Lancer Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+26808,Gulf States Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+26905,Century-Natl Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+27022,Wisconsin Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+27065,Rockford Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+27499,Southwest General Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+27766,Missouri Valley Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+27980,Federated Natl Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+29297,Home State Cnty Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+29378,Old American Cty Mut Fire Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+29440,Mountain West Farm Bu Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+31062,IFA Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+31550,Haulers Ins Co Inc,1,100,55,45,False,pending_fold_specific_rules,False
+31810,Middle States Ins Co Inc,1,100,55,45,False,pending_fold_specific_rules,False
+32301,Nichido Fire & Marine Ins Co Ltd,1,100,55,45,False,pending_fold_specific_rules,False
+32387,Star Cas Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+32743,Alliance Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+33499,Dorinco Rein Co,1,100,55,45,False,pending_fold_specific_rules,False
+33545,Seminole Cas Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+34509,Rider Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+34525,First American Specilaty Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+34592,Nodak Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+34606,Center Mut Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+35173,Agency Ins Co Of MD Inc,1,100,55,45,False,pending_fold_specific_rules,False
+35408,Sirius Amer Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+37028,New Jersey Citizens United Rcp Exch,1,100,55,45,False,pending_fold_specific_rules,False
+37486,National Automotive Ins,1,100,55,45,False,pending_fold_specific_rules,False
+37850,Pacific Specialty Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+38997,Nissan Fire & Marine Ins Co Us Br,1,100,55,45,False,pending_fold_specific_rules,False
+39381,Adriatic Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+40223,Baltica-Skandinavia Rein Co Of Amer,1,100,55,45,False,pending_fold_specific_rules,False
+40550,Pacific Pioneer Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+40568,Seguros Triples Inc,1,100,55,45,False,pending_fold_specific_rules,False
+40720,Interstate Auto Ins Co Inc,1,100,55,45,False,pending_fold_specific_rules,False
+41041,Auto Club South Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+41459,Armed Forces Ins Exchange,1,100,55,45,False,pending_fold_specific_rules,False
+41700,Southern Group Ind Inc,1,100,55,45,False,pending_fold_specific_rules,False
+42439,Toa-Re Ins Co Of Amer,1,100,55,45,False,pending_fold_specific_rules,False
+42552,Nova Cas Co,1,100,55,45,False,pending_fold_specific_rules,False
+42749,Traders Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+42846,Atlantic Cas Ins Co,1,100,55,45,False,pending_fold_specific_rules,False
+43354,San Antonio Reins Co,1,100,55,45,False,pending_fold_specific_rules,False
+43494,American Hallmark Ins Co Of TX,1,100,55,45,False,pending_fold_specific_rules,False

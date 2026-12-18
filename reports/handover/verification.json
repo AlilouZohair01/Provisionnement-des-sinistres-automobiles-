@@ -1,0 +1,86 @@
+{
+  "release": "v1.0.0-rc1",
+  "started_at_utc": "2026-12-14T09:31:36.236819+00:00",
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 60 Stepping 3, GenuineIntel",
+  "logical_cpu_count": 8,
+  "scope": "Existing environment, offline frozen rerun; no fresh install or new selection/freeze.",
+  "steps": [
+    {
+      "name": "tests",
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=reports/handover/tests.xml"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 18.422,
+      "log": "tests.log"
+    },
+    {
+      "name": "intake",
+      "arguments": [
+        "scripts/intake.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.752,
+      "log": "intake.log"
+    },
+    {
+      "name": "triangles",
+      "arguments": [
+        "scripts/triangles.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.32,
+      "log": "triangles.log"
+    },
+    {
+      "name": "final_evaluation",
+      "arguments": [
+        "scripts/run_evaluation.py",
+        "final"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 12.533,
+      "log": "final_evaluation.log"
+    },
+    {
+      "name": "reporting",
+      "arguments": [
+        "scripts/build_reporting.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 8.434,
+      "log": "reporting.log"
+    }
+  ],
+  "status": "passed",
+  "pipeline_elapsed_seconds": 25.039,
+  "protected_sha256": {
+    "config/frozen_evaluation.json": "12b371c7aa9a429134e219c16cd73e708dfd97469554bdb60f6cdf365ef3f9bf",
+    "data/processed/evaluation/final_scored_cells.csv": "df9fbb20f67b50207569955925436c31fd11694e1252bb65f5d5990e07153c6b",
+    "reports/reporting/dashboard/Auto_Claims_Dashboard.pbix": "df8488b80c7d39b7e55c528f09e68be76e9ff2db2efb3e8c138a6c27809bf9b8",
+    "data/processed/reporting/Insurers.csv": "160329b7f88e4e6e1462209d1e945979781e757fd37eca79e6b71189038aa43f",
+    "data/processed/reporting/Reserves.csv": "8ba03579675277a1ef9cefda9566821fff93bd8a82b6b226c306741a3cd1a7bb",
+    "data/processed/reporting/Results.csv": "e9ceb5537feb7bbb75105728d20e28d1008bb52334f63e7e99970f522ae6c186",
+    "data/processed/reporting/Shap.csv": "f3bd0c7f98ddb46f74419185885b0c6eb998a4bc22987366bc30c008c498aefe",
+    "data/processed/reporting/shap_cells.csv": "62bf590b5668e9dd350c8516bc4a4a539b84d2e75e40be67077bdff6c30459c6",
+    "data/processed/reporting/Timeline.csv": "6ef26c095c369bbada3db80ec9c032a56149230ec59ebb4231bcc0f6d07246b1"
+  },
+  "unchanged": {
+    "config/frozen_evaluation.json": true,
+    "data/processed/evaluation/final_scored_cells.csv": true,
+    "reports/reporting/dashboard/Auto_Claims_Dashboard.pbix": true,
+    "data/processed/reporting/Insurers.csv": true,
+    "data/processed/reporting/Reserves.csv": true,
+    "data/processed/reporting/Results.csv": true,
+    "data/processed/reporting/Shap.csv": true,
+    "data/processed/reporting/shap_cells.csv": true,
+    "data/processed/reporting/Timeline.csv": true
+  },
+  "pbix_zip_integrity": true,
+  "completed_at_utc": "2026-12-14T09:32:19.837280+00:00"
+}

@@ -1,0 +1,8 @@
+.................................                                        [100%]
+============================== warnings summary ===============================
+tests/test_models.py: 99 warnings
+  C:\Users\Zohair\Desktop\quant project\Provisionnement des sinistres automobiles\.venv\Lib\site-packages\chainladder\core\base.py:702: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    val_array.astype("datetime64[M]") + ddim_arr[s][None, :] + 1
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+33 passed, 99 warnings in 16.81s

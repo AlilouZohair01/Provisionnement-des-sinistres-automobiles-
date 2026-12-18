@@ -1,0 +1,91 @@
+{
+  "status": "baseline_implementation_validation_forecasts_only",
+  "created_at_utc": "2026-12-12T15:18:30.777452+00:00",
+  "source_sha256": "d8d06ffbeaba7e6ce896a70417ef58fbc9840b71caffcbe488fb58fa59536ec9",
+  "rules_sha256": "bc5327d614311bb0abd3278fbfe68b75efd451463e562f7146cee83fa3374bec",
+  "settings_sha256": "649b47d51a1656325ce30063278e1669fbd5d86340cde059c9a6c79b9ef7e8c8",
+  "code_sha256": {
+    "models.py": "fb6cdd40ecb42c520bd4cf17f307b4d738d5c41bec1f430c40aba63365667f81",
+    "run_models.py": "a128f1daf2eedfa34507c50210488af3b34fefc21eb000e323f2b263f397fd58",
+    "triangles.py": "e623c466904c69714a1bdeb574d075adad7bcdb2e2ef971fffb49e6e065dd907"
+  },
+  "settings": {
+    "version": "step3-baseline-v1",
+    "status": "baseline_not_tuned_not_frozen_for_final_holdout",
+    "seed": 42,
+    "features": [
+      "development_age",
+      "accident_year_offset",
+      "previous_cumulative_paid",
+      "previous_incremental_paid"
+    ],
+    "year_origin": 1988,
+    "minimum_training_age": 2,
+    "premium_used": false,
+    "clip_negative_predictions": false,
+    "linear_regression": {
+      "fit_intercept": true
+    },
+    "gradient_boosting": {
+      "loss": "squared_error",
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "min_samples_leaf": 10,
+      "subsample": 1.0
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "chainladder": "0.10.1",
+    "duckdb": "2.0.1",
+    "joblib": "1.6.0"
+  },
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "folds": [
+    {
+      "cutoff": 1994,
+      "regression_training_rows": 3066,
+      "training_keys_sha256": "e3d8eb6795b716dd610bf106be7eaedf4e5691faaac2d94ec5afcbc897394d7c",
+      "max_training_calendar_year": 1994,
+      "scaler_mean": [
+        3.6666666666666665,
+        1.6666666666666667,
+        48033.89302022179,
+        16448.379973907373
+      ]
+    },
+    {
+      "cutoff": 1995,
+      "regression_training_rows": 4088,
+      "training_keys_sha256": "e5a1fee6fd743c5b74efa3e17e263a06f3c8d2ba97062a36014c4641ba824f9e",
+      "max_training_calendar_year": 1995,
+      "scaler_mean": [
+        4.0,
+        2.0,
+        51528.87426614481,
+        15503.454500978474
+      ]
+    },
+    {
+      "cutoff": 1996,
+      "regression_training_rows": 5256,
+      "training_keys_sha256": "20b8a3ca73856039613643884ec90445d0ebba182c448140f5659909e1c9e877",
+      "max_training_calendar_year": 1996,
+      "scaler_mean": [
+        4.333333333333333,
+        2.3333333333333335,
+        54703.2595129376,
+        14625.246194824962
+      ]
+    }
+  ],
+  "forecasts_sha256": "64e754153aad1e96597f06a1511cdec1513198c3a536cee9abe9f545b7b1fded",
+  "elapsed_seconds": 6.177,
+  "final_holdout_run": false,
+  "actual_outcomes_scored": false,
+  "chainladder_library_role": "Independent reference verification of standard positive triangles; production factor code implements explicit signed-data and pooled fallback rules."
+}

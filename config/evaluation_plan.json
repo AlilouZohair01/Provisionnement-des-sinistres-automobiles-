@@ -1,0 +1,19 @@
+{
+  "version": "step4-v1",
+  "selection_metric": "mean_of_three_fold_aggregate_insurer_error_percent",
+  "selection_tiebreak": "mean_portfolio_error_percent_then_candidate_order",
+  "selection_rationale": "Equal weighting of the three validation years; absolute insurer errors prevent aggregate cancellation from driving parameter selection. Portfolio and insurer recommendations are reported separately after evaluation.",
+  "linear_candidates": [
+    {"id": "linear_intercept", "fit_intercept": true},
+    {"id": "linear_no_intercept", "fit_intercept": false}
+  ],
+  "boosting_candidates": [
+    {"id": "boosting_baseline", "n_estimators": 100, "max_depth": 2, "min_samples_leaf": 10},
+    {"id": "boosting_200_depth2_leaf5", "n_estimators": 200, "max_depth": 2, "min_samples_leaf": 5},
+    {"id": "boosting_200_depth2_leaf20", "n_estimators": 200, "max_depth": 2, "min_samples_leaf": 20},
+    {"id": "boosting_200_depth3_leaf10", "n_estimators": 200, "max_depth": 3, "min_samples_leaf": 10}
+  ],
+  "chain_ladder_candidate": "chain_ladder_fixed_step2_rules",
+  "unchanged_policies": ["same_eligible_cells_for_all_models", "preserve_signed_predictions", "no_premium_feature", "no_final_holdout_tuning"],
+  "final_recommendation": "Lowest unrounded portfolio error for portfolio use; lowest unrounded aggregate insurer error for insurer review. Ties use the other metric then chain_ladder, linear_regression, gradient_boosting. Retrospective recommendations, not a second independent test of a post-holdout choice."
+}

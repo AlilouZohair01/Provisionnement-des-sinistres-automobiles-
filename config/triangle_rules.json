@@ -1,0 +1,27 @@
+{
+  "version": "step2-v1",
+  "status": "proposed_for_owner_review_not_final_scoring_freeze",
+  "accident_year_start": 1988,
+  "accident_year_end": 1997,
+  "max_development_lag": 10,
+  "folds": [
+    {"cutoff": 1994, "split": "walk_forward_1", "horizon": "next_calendar_year"},
+    {"cutoff": 1995, "split": "walk_forward_2", "horizon": "next_calendar_year"},
+    {"cutoff": 1996, "split": "walk_forward_3", "horizon": "next_calendar_year"},
+    {"cutoff": 1997, "split": "final_holdout", "horizon": "through_age_10"}
+  ],
+  "support_rule": "Use every observed consecutive pair. Require at least one pair, positive aggregate starting cumulative paid, and nonnegative aggregate ending cumulative paid; otherwise try the pooled observed pairs from the same fold. No clipping.",
+  "entity_rule": "Retain all structurally valid entities, including zero histories. Eligibility is per target cell and requires support for every intervening age transition.",
+  "premium_policy": "Not used to determine eligibility; excluded from the initial feature plan pending historical availability review.",
+  "negative_payments": "Preserve signed increments and cumulative amounts; no automatic exclusion or correction.",
+  "new_accident_years": "Never forecast accident years after the fold cutoff.",
+  "metrics": {
+    "error": "predicted minus actual payment increments aggregated over eligible target cells per entity",
+    "portfolio_error_percent": "100 * abs(sum(entity errors)) / sum(actual eligible payments)",
+    "signed_bias_percent": "100 * sum(entity errors) / sum(actual eligible payments)",
+    "aggregate_insurer_error_percent": "100 * sum(abs(entity errors)) / sum(actual eligible payments)",
+    "nonpositive_denominator": "Percentages unavailable; retain currency errors.",
+    "ranking": "Unrounded portfolio error for portfolio use, aggregate insurer error for insurer review; tie-break with the other metric, then model simplicity.",
+    "fold_reporting": "One-year validation results reported separately from the multi-year final holdout. All three models must use the same declared eligible cells."
+  }
+}
